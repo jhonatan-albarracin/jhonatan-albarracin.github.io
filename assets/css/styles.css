@@ -64,6 +64,8 @@ a { color: var(--ink); }
 .campo dt { margin-bottom: 12px; font: 700 0.7rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 .campo dd { margin: 0; }
 .campos.extra { margin-top: 20px; border-top: 4px solid var(--ink); padding-top: 22px; }
+/* Enlaces de campos ya rellenos: se leen como datos reales, no como huecos en cursiva */
+.campos a, .documentos a, .captura a { color: var(--ink); font-style: normal; text-transform: none; font-weight: 700; text-underline-offset: 3px; }
 .pista { margin-top: 24px; border-left: 6px solid var(--accent); padding-left: 14px; font: 700 0.82rem var(--sans); color: var(--muted); }
 
 /* ---------- 00 · Portada ---------- */

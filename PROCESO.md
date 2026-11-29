@@ -660,3 +660,99 @@ El usuario aportó `diplomaDistinguido.jpg` y pidió una sección propia **debaj
 - [ ] Revisar que el diploma no muestre datos privados (DNI, correo personal, dirección) antes de la exposición pública.
 - [ ] El usuario rellena los capítulos 03–06 y el apéndice.
 - [ ] El usuario hace los commits / `push`.
+
+---
+
+## 23. Iteración 16 · CV corregido publicado y capítulo 06 completado (28/11/2026)
+
+El usuario entregó `cv-JhonatanAlbarracin.pdf` (diseño Canva) como **CV definitivo corregido**: ya no contiene la entrada ficticia de TechSolutions. Sobre la duda de los datos personales se comprobó el PDF original de la ficha: la frase «No publiques datos personales innecesarios» está en el **PASO 5 · Incorpora tus datos de contacto** y se aplica solo al apartado de contacto. Por decisión del usuario no se crea una versión pública alternativa del CV.
+
+| Cambio | Detalle |
+| --- | --- |
+| CV corregido | Se sustituyó `docs/CV_Jhonatan_Albarracin.pdf` por el PDF entregado, conservando el nombre para no romper enlaces. `docs/CV_Jhonatan_Albarracin_CORREGIDO.md` sigue siendo la versión en texto. |
+| Capítulo 06 | Rellenado con email profesional, GitHub, LinkedIn y enlace al CV. **Sin teléfono en la web**, según el paso 5 de la ficha; el teléfono sigue en el PDF para el proceso de selección. |
+| Apéndice A3 | Los seis huecos de «Documentos» se sustituyeron por enlaces reales: CV, guía de la ficha, guion, proceso, matriz y presentación (`docs/presentaci%C3%B3n.pdf`). |
+| CSS | Regla `.campos a, .documentos a` para que los enlaces rellenos no se lean como huecos en cursiva gris; `styles.css?v=16`. |
+| Documentación | Checklists de `04_GUIA_FICHA_PRACTICA.md` y `MATRIZ_EVALUACION.md` actualizados; `README.md` y la tabla de correspondencia dejan de decir que el PDF contiene un dato ficticio. |
+
+### Verificación
+
+- [x] 24 enlaces del `index.html` revisados: 0 anclas rotas y 0 archivos locales ausentes.
+- [x] No aparece el teléfono en `index.html`; en `#contacto` solo hay datos profesionales.
+- [x] El PDF sustituido es el corregido y conserva su ruta, así que los enlaces antiguos siguen funcionando.
+- [x] Quedan 94 huecos entre corchetes, todos en los capítulos 03–05 y el apéndice.
+- [ ] El usuario rellena los capítulos 03–05 y el apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 24. Iteración 17 · competencias pulidas y evidencia de las prácticas (28/11/2026)
+
+El usuario editó el capítulo 02 por su cuenta (Navicat, capacidad de aprendizaje, evidencia de prácticas) y pidió repasar esos cambios. Precisó que en PETI hizo **módulos y funcionalidades internas de plataformas**, sin capturas mostrables, y que de las prácticas solo conserva la **carta de recomendación**.
+
+| Cambio | Detalle |
+| --- | --- |
+| Técnicas | Añadidas `Python`, `.NET / ASP.NET con C#` y `Odoo y XML` desde el CV corregido; Navicat se dejó como herramienta de gestión de BD, no como concepto SQL; `JavaScript (básico)` para igualar el nivel del CV. |
+| Personales | `Resolución de problemas y pensamiento analítico` para incluir el término literal del CV sin añadir una competencia nueva. |
+| Autodidactas | «Capacidad de aprendizaje y Aprendizaje autónomo» se unificó en una sola frase con ambos términos y sin mayúscula redundante. |
+| Evidencia de técnicas | «Código y capturas en el capítulo 03» se cambió por «se detallarán en el capítulo 03», porque ese capítulo aún está vacío; se añadió enlace al GitHub público. Se distingue lo académico de lo interno de empresa. |
+| Evidencia de personales | Reformulada con datos reales: PETI (02/2024–08/2024), stack desconocido, módulos internos entregados. La **carta de recomendación** se declara como evidencia verificable y se explica que no hay capturas por ser código interno. |
+| Apéndice A4 | Nuevo campo «Carta de recomendación» para que la evidencia citada en el capítulo 02 aparezca también en el apéndice. |
+
+### Verificación
+
+- [x] Ortografía corregida: «académicos», «tenía», «adapté», «situación», «saqué».
+- [x] Las 8 técnicas y 4 personales + 3 autodidactas siguen siendo verificables contra `CV_Jhonatan_Albarracin_CORREGIDO.md`.
+- [x] No se inventa ninguna captura, repositorio de empresa ni testimonio.
+- [ ] El usuario rellena los capítulos 03–05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 25. Iteración 18 · capítulo 01 alineado con el CV (29/11/2026)
+
+Tras revisar los capítulos acabados, el usuario pidió aplicar la propuesta de presentación y objetivo y aclarar la titulación. Confirmó que empezó el Grado Superior en DAW en 2025 y que **2027 es la fecha prevista de fin**, todavía no cumplida.
+
+| Cambio | Detalle |
+| --- | --- |
+| Portada | `Técnico Superior en Desarrollo de Aplicaciones Web (en curso)`. Se deliberadamente no añadir `06/2027` aquí para que no se lea como título ya obtenido; las fechas `09/2025 – 06/2027 (fin previsto)` se reservan para `#formacion`. |
+| Meta descripción | Añadido `(en curso)` para que el fragmento de búsqueda coincida con la portada. |
+| Presentación | Incluye los 6 meses en PETI, la ingeniería terminada, el DAW en curso y el stack real (Python, .NET/ASP.NET, JavaScript, MySQL/PostgreSQL, Odoo) con foco backend/fullstack. |
+| Objetivo | Sustituido el texto genérico por un objetivo junior concreto en backend/fullstack y crecimiento hacia una multinacional, coincidente con el perfil del CV. |
+| Documentos | Los archivos de estado que decían «5 técnicas» pasan a «8 técnicas» (`README.md`, `04_GUIA_FICHA_PRACTICA.md`, `MATRIZ_EVALUACION.md`). Las menciones históricas de `PROCESO.md` se conservan. |
+
+### Verificación
+
+- [x] Los datos nuevos del capítulo 01 figuran en `CV_Jhonatan_Albarracin_CORREGIDO.md` y en `presentación.pdf`; no se inventa experiencia ni fecha de graduación cumplida.
+- [x] `index.html` mantiene 0 teléfonos y los enlaces siguen sin roturas.
+- [ ] Revisar el JPG del diploma antes de exponer para comprobar que no muestra datos privados.
+- [ ] El usuario rellena los capítulos 03–05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 26. Iteración 19 · capítulo 03 completado con dos proyectos reales (29/11/2026)
+
+El usuario preguntó qué proyectos podían entrar. Se consultaron las API públicas de GitHub de `jhonatan-albarracin` y `SoloK4tt`, y el contenido de los repositorios candidatos. Eligió la pareja propuesta: **miCita + Formulario de alta de usuario**.
+
+| Proyecto | Fuente verificada | Estado declarado en la web |
+| --- | --- | --- |
+| miCita | `proyectoDAW`: README, `docs/00-documentoInicio.md`, análisis de 47 KB, estado del arte, notas de privacidad y registro de tutoría. Documento de inicio fechado 12/11/2026, DAW 2.º, curso 2026-27. | En curso: solo documentación; sin capturas ni código de aplicación público todavía. |
+| Formulario de alta | `proyectoFormulario`: `index.html` con validaciones en JS, CSS e imagen; Pages activo y demo comprobada cargando. | Terminado, con código y demo pública. |
+
+| Cambio | Detalle |
+| --- | --- |
+| `#proyectos` | Las dos fichas dejan de ser plantilla. Cada una tiene los seis campos de la ficha más el enlace, con estado explícito (`en curso` / `terminado`) en la etiqueta. |
+| Honestidad | En miCita se distingue lo documentado de lo pendiente: Spring Boot y el despliegue figuraban como los ámbitos menos trabajados en el documento original, y en la web se dice que se reforzarán durante el proyecto; la solución se marca «en curso». No se inventa ninguna captura. |
+| Demos | El formulario enlaza repo y demo de GitHub Pages (URL comprobada). Se descartaron `triqui-acs`, `Flask-MongoDB-CRUD` y `Prometeo` por ser de 2024, anteriores al ciclo y —en el juego— retirados por el usuario; `Gimnasio` es Java de 1.º y `dwec-exercises` solo contiene un README. |
+| CSS | `.captura a` entra en la regla de enlaces rellenos y `styles.css?v=17` para que el enlace de la demo no salga en mayúsculas grises de marcador de posición. |
+| Documentos | Checklist de proyectos marcado en `04_GUIA_FICHA_PRACTICA.md` y `MATRIZ_EVALUACION.md`; `README.md` y `GUION_EXPOSICION.md` actualizados con los dos proyectos reales y sin la referencia a «tres repositorios». |
+
+### Verificación
+
+- [x] Las siete URL nuevas (2 repos, 1 demo, enlaces internos) se comprobaron: la demo del formulario carga y los repos existen.
+- [x] Los quince campos de las dos fichas contienen datos reales verificados en GitHub; cero huecos en `#proyectos`.
+- [x] Los códigos 0612–0615 se acompañan de sus nombres oficiales (BOE) para que un evaluador ajeno al ciclo los entienda.
+- [ ] Si miCita avanza, sustituir «sin captura todavía» por una captura o demo real.
+- [ ] El usuario rellena los capítulos 04–05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.

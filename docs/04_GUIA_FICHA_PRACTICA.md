@@ -41,11 +41,11 @@ Este portafolio usa **GitHub Pages**: permite publicar una web estática desde u
 > El sitio tiene los capítulos y las líneas preparadas. Marca cada casilla cuando hayas escrito tu información real.
 
 - [x] He incluido mi presentación profesional. → `index.html#portada` y `#sobre-mi`
-- [x] He identificado al menos 4 competencias técnicas. → `#competencias` (5)
+- [x] He identificado al menos 4 competencias técnicas. → `#competencias` (8)
 - [x] He identificado al menos 3 competencias personales. → `#competencias` (4)
-- [ ] He descrito 2 proyectos realizados durante el ciclo. → `#proyectos` (dos fichas con seis campos)
+- [x] He descrito 2 proyectos realizados durante el ciclo. → `#proyectos` (miCita y Formulario de alta de usuario; seis campos + enlace en cada ficha)
 - [ ] He incluido mi formación académica. → `#formacion`
-- [ ] He añadido medios de contacto profesionales. → `#contacto`
+- [x] He añadido medios de contacto profesionales. → `#contacto` (email, GitHub, LinkedIn y CV; sin teléfono)
 - [x] El diseño es claro y organizado. → índice con seis capítulos + apéndice
 - [ ] He revisado la ortografía y los enlaces. → revisión final antes de exponer
 
@@ -76,11 +76,11 @@ Este portafolio usa **GitHub Pages**: permite publicar una web estática desde u
 
 | Apartado de la ficha | Dónde se rellena |
 | --- | --- |
-| Identidad profesional y frase | Portada (`#portada`, rellenado) y `#sobre-mi` (pendiente) |
-| Competencias técnicas y personales | `#competencias`: huecos para técnicas, personales y autodidactas, más líneas de evidencia |
+| Identidad profesional y frase | Portada (`#portada`) y `#sobre-mi` (rellenados) |
+| Competencias técnicas y personales | `#competencias`: 8 técnicas, 4 personales, 3 autodidactas y 2 evidencias (rellenado) |
 | Dos proyectos del ciclo | `#proyectos`: dos fichas con los seis campos que exige la ficha y espacio para captura |
 | Formación, cursos e idiomas | `#formacion` |
 | Experiencia y colaboraciones | `#experiencia` |
-| Contacto profesional | `#contacto` (email, GitHub, LinkedIn, CV y teléfono opcional) |
+| Contacto profesional | `#contacto` (rellenado: email, GitHub, LinkedIn y CV; sin teléfono en la web) |
 | DAFO/CAME, marca, documentos y referencias | Apéndice (`#apendice`) |
 | Revisión y trazabilidad | `docs/MATRIZ_EVALUACION.md` y `PROCESO.md` |

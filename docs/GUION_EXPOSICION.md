@@ -38,15 +38,13 @@
 
 ## 2:20 – 3:20 · Muestras de trabajo
 
-**Qué se muestra:** sección `#proyectos`; señalar las dos tarjetas y los huecos marcados en terracota.
+**Qué se muestra:** sección `#proyectos`; abrir **miCita** primero y después la demo del formulario.
 
-> Muestro dos proyectos del ciclo. Cada tarjeta sigue exactamente lo que pide la ficha: qué es y qué problema resuelve, tecnologías, qué parte desarrollé yo y una dificultad con su solución. En esta versión los campos están preparados y los completaré con los detalles reales antes de buscar empleo; enseñar el proceso también es parte del portafolio.
+> Muestro dos trabajos del ciclo que se complementan. El primero es **miCita**, una plataforma de citas y reservas para autónomos y pequeños negocios: muestro el documento de inicio, el análisis de requisitos y el estado del arte, porque la implementación sigue en curso. El problema nace de casa: gestionar citas por WhatsApp o teléfono quita tiempo y genera solapes. El segundo es un **formulario de alta de usuario** terminado y con demo pública: valida campos obligatorios, fecha y mayoría de edad, correo y contraseñas. Ahí se ve el código real y el resultado.
 
-**Conexión con el proyecto personal (del texto original):**
+> Enlazo los dos repositorios y la demo. Si me preguntáis por el estado de miCita, digo que está en fase de análisis y diseño: es más honesto que fingir una captura que todavía no existe.
 
-> El proyecto de citas y reservas responde a mi objetivo personal: una herramienta práctica para que pequeños empresarios y profesionales gestionen horarios, servicios y reservas en un solo lugar, con interfaz intuitiva.
-
-> **Antes de exponer:** sustituye este párrafo por los datos reales de los dos proyectos cuando rellenes `#proyectos`.
+> **Si preguntan por el código:** abrir `github.com/jhonatan-albarracin/proyectoDAW` para la documentación y `jhonatan-albarracin.github.io/proyectoFormulario` para la demo.
 
 ---
 
@@ -77,7 +75,7 @@
 ## 4:50 – 5:00 · Cierre y transición a preguntas
 
 - Dejar la web en la sección de contacto y sonreír.
-- Si preguntan por el código: enlazar `https://github.com/jhonatan-albarracin` y abrir directamente uno de los tres repositorios.
+- Si preguntan por el código: abrir `proyectoDAW` (documentación de miCita) o `proyectoFormulario` (código y demo), no el resto de repositorios antiguos.
 - Si preguntan por mi meta: decir que quiero una multinacional (Indra, Google, Amazon o similar), pero que hoy es un **objetivo**, no un puesto ya conseguido.
 
 ## Checklist antes de exponer
