@@ -159,6 +159,39 @@ a { color: var(--ink); }
 }
 .panel-oscuro .huecos li { margin-bottom: 14px; }
 
+/* Alternancia claro/oscuro en los capítulos 03–06 (00 negro, 01 blanco, 02 negro…) */
+.cuerpo-claro {
+  background: var(--sheet);
+  border: 2px solid var(--ink);
+  border-top: 8px solid var(--accent);
+  padding: 28px 30px 30px;
+}
+.cuerpo-oscuro {
+  background: var(--ink);
+  border-top: 8px solid var(--accent);
+  padding: 28px 30px 30px;
+  color: #fff;
+}
+.cuerpo-oscuro .eyebrow,
+.cuerpo-oscuro .campo dt,
+.cuerpo-oscuro .captura figcaption { color: #fff; opacity: 0.74; }
+.cuerpo-oscuro .ficha .eyebrow { color: var(--accent); opacity: 1; }
+.cuerpo-oscuro .ficha,
+.cuerpo-oscuro .cuadro,
+.cuerpo-oscuro .captura { background: #191b21; border-color: rgba(255, 255, 255, 0.32); color: #fff; }
+.cuerpo-oscuro .ficha .campo,
+.cuerpo-oscuro .campos.extra .campo,
+.cuerpo-oscuro .documentos .campo { border-top-color: rgba(255, 255, 255, 0.32); }
+.cuerpo-oscuro .linea { color: #fff; border-bottom-color: rgba(255, 255, 255, 0.32); font-style: normal; }
+.cuerpo-oscuro a,
+.cuerpo-oscuro .campos a,
+.cuerpo-oscuro .documentos a,
+.cuerpo-oscuro .captura a { color: #fff; }
+.cuerpo-oscuro .subtitulo,
+.cuerpo-oscuro .titulo-linea { border-top-color: #fff; border-bottom-color: rgba(255, 255, 255, 0.32); }
+.cuerpo-oscuro .cuadro h3 { border-bottom-color: #fff; }
+.cuerpo-oscuro .cert-preview { border-color: rgba(255, 255, 255, 0.32); background: #fff; }
+
 /* ---------- Capítulos ---------- */
 .capitulo { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; padding: 66px 0; border-bottom: 1px solid var(--ink); scroll-margin-top: 60px; }
 .capitulo-cabecera { grid-column: span 4; align-self: start; }
@@ -179,7 +212,12 @@ a { color: var(--ink); }
 .ficha { border: 1px solid var(--ink); border-top: 6px solid var(--accent); background: var(--sheet); padding: 26px; }
 .ficha .eyebrow { color: var(--accent); }
 .titulo-linea { font-size: 1.7rem; margin-bottom: 20px; padding-bottom: 8px; }
-.captura { display: grid; place-items: center; min-height: 140px; margin-bottom: 22px; background: #e9ebe7; border: 1px solid var(--line); color: var(--blank); font: 800 0.72rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; text-align: center; padding: 12px; }
+.captura { display: grid; place-items: center; min-height: 140px; margin: 0 0 22px; background: #e9ebe7; border: 1px solid var(--line); color: var(--blank); font: 800 0.72rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; text-align: center; padding: 12px; }
+.captura img { display: block; width: 100%; height: auto; }
+.captura figcaption { margin-top: 10px; color: var(--muted); font: 400 0.78rem/1.45 var(--sans); letter-spacing: 0; text-transform: none; text-align: left; }
+.cert-preview { display: block; width: min(240px, 100%); margin-top: 10px; border: 1px solid var(--line); background: var(--sheet); }
+.cert-preview img { display: block; width: 100%; height: auto; }
+.cert-preview:hover { border-color: var(--accent); }
 .ficha .campos { display: block; }
 .ficha .campo { border-top: 1px solid var(--line); padding: 12px 0 14px; }
 .ficha.extra { margin-top: 24px; }
@@ -238,4 +276,6 @@ a { color: var(--ink); }
   .numero, .ficha, .captura, .portada-campos, .panel-oscuro, .evidencia-logro { background: #fff; color: #000; border-color: #000; }
   .portada-campos .eyebrow, .portada-campos .campo dt, .portada-campos .campo dd.linea,
   .panel-oscuro .grupo h3, .panel-oscuro .linea { color: #000; opacity: 1; }
+  .cuerpo-claro, .cuerpo-oscuro, .cuerpo-oscuro .ficha, .cuerpo-oscuro .cuadro, .cuerpo-oscuro .captura { background: #fff; color: #000; border-color: #000; }
+  .cuerpo-oscuro .linea, .cuerpo-oscuro a, .cuerpo-oscuro .campo dt, .cuerpo-oscuro .eyebrow, .cuerpo-oscuro .captura figcaption { color: #000; opacity: 1; }
 }

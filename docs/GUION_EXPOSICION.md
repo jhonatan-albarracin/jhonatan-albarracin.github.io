@@ -42,7 +42,7 @@
 
 > Muestro dos trabajos del ciclo que se complementan. El primero es **miCita**, una plataforma de citas y reservas para autónomos y pequeños negocios: muestro el documento de inicio, el análisis de requisitos y el estado del arte, porque la implementación sigue en curso. El problema nace de casa: gestionar citas por WhatsApp o teléfono quita tiempo y genera solapes. El segundo es un **formulario de alta de usuario** terminado y con demo pública: valida campos obligatorios, fecha y mayoría de edad, correo y contraseñas. Ahí se ve el código real y el resultado.
 
-> Enlazo los dos repositorios y la demo. Si me preguntáis por el estado de miCita, digo que está en fase de análisis y diseño: es más honesto que fingir una captura que todavía no existe.
+> Enlazo los dos repositorios y la demo. De miCita muestro una maqueta conceptual etiquetada como tal, no una captura real; del formulario sí enseño la captura real de la demo terminada, con los campos vacíos.
 
 > **Si preguntan por el código:** abrir `github.com/jhonatan-albarracin/proyectoDAW` para la documentación y `jhonatan-albarracin.github.io/proyectoFormulario` para la demo.
 

@@ -44,7 +44,8 @@ Este portafolio usa **GitHub Pages**: permite publicar una web estática desde u
 - [x] He identificado al menos 4 competencias técnicas. → `#competencias` (8)
 - [x] He identificado al menos 3 competencias personales. → `#competencias` (4)
 - [x] He descrito 2 proyectos realizados durante el ciclo. → `#proyectos` (miCita y Formulario de alta de usuario; seis campos + enlace en cada ficha)
-- [ ] He incluido mi formación académica. → `#formacion`
+- [x] He incluido mi formación académica. → `#formacion`
+- [x] He incluido mi experiencia real. → `#experiencia` (prácticas en PETI, 26/02/2024 – 25/08/2024)
 - [x] He añadido medios de contacto profesionales. → `#contacto` (email, GitHub, LinkedIn y CV; sin teléfono)
 - [x] El diseño es claro y organizado. → índice con seis capítulos + apéndice
 - [ ] He revisado la ortografía y los enlaces. → revisión final antes de exponer

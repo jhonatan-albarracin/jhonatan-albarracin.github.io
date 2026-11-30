@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://jhonatan-albarracin.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <title>Jhonatan Stiven Albarracin Agudelo · Portafolio personal</title>
-  <link rel="stylesheet" href="assets/css/styles.css?v=17">
+  <link rel="stylesheet" href="assets/css/styles.css?v=21">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -65,7 +65,7 @@
       </div>
       <div class="capitulo-cuerpo">
         <dl class="campos panel-claro">
-          <div class="campo ancho"><dt>Presentación</dt><dd class="linea linea-larga">Soy Jhonatan, desarrollador de software junior con 6 meses de experiencia en PETI Soluciones Productivas, graduado en Ingeniería de Sistemas y con el Grado Superior en DAW en curso. Trabajo con Python, .NET/ASP.NET, JavaScript, MySQL/PostgreSQL y Odoo, y me interesa especialmente el desarrollo backend y fullstack.</dd></div>
+          <div class="campo ancho"><dt>Presentación</dt><dd class="linea linea-larga">Soy Jhonatan, desarrollador de software junior con 6 meses de experiencia en PETI Soluciones Productivas, graduado en Ingeniería de Sistemas y con el Grado Superior en DAW en curso. He trabajado en entornos con Java, Python, .NET/ASP.NET, JavaScript, MySQL/PostgreSQL y Odoo, y me interesa especialmente el desarrollo backend y fullstack.</dd></div>
           <div class="campo ancho"><dt>Objetivo</dt><dd class="linea linea-larga">Busco un puesto junior donde aportar en desarrollo backend o fullstack, seguir aprendiendo de un equipo con criterio técnico y crecer hacia una multinacional tecnológica.</dd></div>
           <div class="campo"><dt>Ubicación</dt><dd class="linea">Gijón, Asturias, España</dd></div>
           <div class="campo"><dt>Idiomas</dt><dd class="linea">Español nativo e inglés B2</dd></div>
@@ -73,8 +73,8 @@
         </dl>
         <figure class="evidencia-logro">
           <p class="eyebrow">Evidencia del logro</p>
-          <a href="assets/img/diplomaDistinguido.jpg" target="_blank" rel="noopener" aria-label="Abrir el diploma de estudiante distinguido a tamaño completo">
-            <img src="assets/img/diplomaDistinguido.jpg" alt="Diploma de estudiante distinguido de Jhonatan Stiven Albarracin Agudelo en ingeniería de sistemas y computación, con nota 4,0/5,0" width="802" height="620" decoding="async">
+          <a href="docs/diploma_estudiante_distinguido_redacted.pdf" target="_blank" rel="noopener" aria-label="Abrir la versión pública del diploma de estudiante distinguido en PDF">
+            <img src="assets/img/diplomaDistinguido.jpg" alt="Vista previa del diploma de estudiante distinguido de Jhonatan Stiven Albarracin Agudelo en ingeniería de sistemas y computación, con nota 4,0/5,0; al pulsar se abre el PDF" width="802" height="567" decoding="async">
           </a>
           <figcaption>Diploma de estudiante distinguido · Ingeniería en sistemas y computación · 4,0/5,0</figcaption>
         </figure>
@@ -137,18 +137,21 @@
         <h2 id="proyectos-title">Mis proyectos</h2>
         <p class="descripcion">Dos trabajos del ciclo DAW: uno documentado y en curso, otro terminado con demo pública. Cada ficha recoge los seis campos que pide la ficha más el enlace.</p>
       </div>
-      <div class="capitulo-cuerpo">
+      <div class="capitulo-cuerpo cuerpo-claro">
         <div class="fichas">
           <!-- FICHA 01: miCita, proyecto del ciclo con documentación pública -->
           <article class="ficha">
             <p class="eyebrow">Proyecto 01 · en curso</p>
             <h3 class="linea titulo-linea">miCita · gestión de citas y reservas</h3>
-            <div class="captura"><span>Documentación pública · sin captura todavía</span></div>
+            <figure class="captura">
+              <img src="assets/img/micita-mockup.jpg" alt="Maqueta conceptual de miCita: calendario semanal con franjas disponibles y panel de reserva" width="1200" height="675">
+              <figcaption>Maqueta conceptual; la aplicación está en desarrollo. <a href="assets/img/micita-mockup.jpg" target="_blank" rel="noopener">Ver a tamaño completo ↗</a></figcaption>
+            </figure>
             <dl class="campos">
               <div class="campo"><dt>Qué es</dt><dd class="linea linea-larga">Plataforma web para que autónomos y pequeños negocios configuren su calendario y sus clientes reserven citas online.</dd></div>
               <div class="campo"><dt>Problema</dt><dd class="linea linea-larga">Las citas se gestionan por WhatsApp, llamadas o papel: se solapan horarios, hay ausencias sin aviso y el empresario no puede poner límites a su disponibilidad. Lo vi de cerca en casa, con un negocio de manicura y otro de limpiezas a domicilio.</dd></div>
               <div class="campo"><dt>Tecnologías</dt><dd class="linea linea-larga">Previstas en el documento de inicio: HTML, CSS, JavaScript, Java 21 con Spring Boot, SQL (MySQL/PostgreSQL), Git y GitHub. Spring Boot y el despliegue son los dos ámbitos que tengo previsto reforzar durante el proyecto, por ser los que menos había trabajado hasta ahora.</dd></div>
-              <div class="campo"><dt>Mi parte</dt><dd class="linea linea-larga">Redacté el documento de inicio, el análisis de requisitos, el estado del arte y las notas de publicación y privacidad; definí el alcance y relacioné el proyecto con los módulos de 2.º: desarrollo en entorno cliente (0612), entorno servidor (0613), despliegue (0614) y diseño de interfaces (0615). La implementación está en curso.</dd></div>
+              <div class="campo"><dt>Mi parte</dt><dd class="linea linea-larga">Redacté el documento de inicio, el análisis de requisitos, el estado del arte y las notas de publicación y privacidad; definí el alcance y relacioné el proyecto con los módulos de 2.º: desarrollo en entorno cliente, entorno servidor, despliegue y diseño de interfaces. La implementación está en curso.</dd></div>
               <div class="campo"><dt>Dificultad</dt><dd class="linea linea-larga">Diseñar la asignación automática de citas entre trabajadores sin que dos clientes reserven el mismo hueco, además de la curva de entrada a Spring Boot y al despliegue.</dd></div>
               <div class="campo"><dt>Solución</dt><dd class="linea linea-larga">En curso: acotar primero la versión mínima (calendario, citas y disponibilidad) y dejar los recordatorios y el historial para después. Las reglas de reparto ya están planteadas en el análisis.</dd></div>
               <div class="campo"><dt>Enlace</dt><dd class="linea"><a href="https://github.com/jhonatan-albarracin/proyectoDAW" target="_blank" rel="noopener">Repositorio con la documentación ↗</a></dd></div>
@@ -158,7 +161,10 @@
           <article class="ficha">
             <p class="eyebrow">Proyecto 02 · terminado</p>
             <h3 class="linea titulo-linea">Formulario de alta de usuario</h3>
-            <div class="captura"><a href="https://jhonatan-albarracin.github.io/proyectoFormulario/" target="_blank" rel="noopener">Abrir demo en GitHub Pages ↗</a></div>
+            <figure class="captura">
+              <img src="assets/img/formulario-alta.jpg" alt="Captura del formulario de alta de usuario «Crea una Nueva Cuenta» con campos de nombre, apellidos, fecha de nacimiento, correo y contraseña" width="1200" height="748">
+              <figcaption>Captura real de la demo terminada. <a href="https://jhonatan-albarracin.github.io/proyectoFormulario/" target="_blank" rel="noopener">Abrir demo en GitHub Pages ↗</a></figcaption>
+            </figure>
             <dl class="campos">
               <div class="campo"><dt>Qué es</dt><dd class="linea linea-larga">Página de creación de cuenta con validación de datos en el cliente, integrada en una interfaz con diseño propio.</dd></div>
               <div class="campo"><dt>Problema</dt><dd class="linea linea-larga">Un formulario sin validar permite enviar campos vacíos, fechas futuras o de menores de edad, correos mal escritos y contraseñas cortas o que no coinciden.</dd></div>
@@ -181,31 +187,32 @@
         <h2 id="formacion-title">Mi formación</h2>
         <p class="descripcion">Titulación, cursos e idiomas.</p>
       </div>
-      <div class="capitulo-cuerpo">
+      <div class="capitulo-cuerpo cuerpo-oscuro">
         <div class="fichas">
           <article class="ficha compacta">
             <p class="eyebrow">Estudios 01</p>
             <dl class="campos">
-              <div class="campo"><dt>Titulación</dt><dd class="linea">[Nombre del título]</dd></div>
-              <div class="campo"><dt>Centro</dt><dd class="linea">[Centro]</dd></div>
-              <div class="campo"><dt>Fechas</dt><dd class="linea">[Inicio – fin o “en curso”]</dd></div>
-              <div class="campo"><dt>Detalle</dt><dd class="linea">[Nota, mención o proyecto relevante]</dd></div>
+              <div class="campo"><dt>Titulación</dt><dd class="linea">Grado Superior en Desarrollo de Aplicaciones Web (DAW)</dd></div>
+              <div class="campo"><dt>Centro</dt><dd class="linea">CIFP La Laboral · Gijón, España</dd></div>
+              <div class="campo"><dt>Fechas</dt><dd class="linea">09/2025 – 06/2027 (fin previsto, en curso)</dd></div>
+              <div class="campo"><dt>Detalle</dt><dd class="linea">En curso; todavía sin nota final. Ahora mismo estoy en la fase de análisis y diseño.</dd></div>
+              <div class="campo"><dt>Proyecto relevante</dt><dd class="linea linea-larga">miCita, plataforma de gestión de citas y reservas para autónomos y pequeños negocios. Estoy redactando la documentación: documento de inicio, requisitos y estado del arte; la implementación sigue en curso. <a href="https://github.com/jhonatan-albarracin/proyectoDAW" target="_blank" rel="noopener">Ver documentación ↗</a></dd></div>
             </dl>
           </article>
           <article class="ficha compacta">
             <p class="eyebrow">Estudios 02</p>
             <dl class="campos">
-              <div class="campo"><dt>Titulación</dt><dd class="linea">[Nombre del título]</dd></div>
-              <div class="campo"><dt>Centro</dt><dd class="linea">[Centro]</dd></div>
-              <div class="campo"><dt>Fechas</dt><dd class="linea">[Inicio – fin]</dd></div>
-              <div class="campo"><dt>Detalle</dt><dd class="linea">[Nota, mención o proyecto relevante]</dd></div>
+              <div class="campo"><dt>Titulación</dt><dd class="linea">Ingeniería de Sistemas y Computación</dd></div>
+              <div class="campo"><dt>Centro</dt><dd class="linea">Universidad Tecnológica de Pereira (UTP) · Colombia</dd></div>
+              <div class="campo"><dt>Fechas</dt><dd class="linea">06/2018 – 12/2024</dd></div>
+              <div class="campo"><dt>Detalle</dt><dd class="linea">Promedio 4,0/5,0 · Diploma de Estudiante Distinguido</dd></div>
+              <div class="campo"><dt>Proyecto relevante</dt><dd class="linea linea-larga">E-Fly, plataforma de gestión de una aerolínea que cubre todo el proceso de la reserva: desde buscar y comprar el boleto hasta realizar el check-in. Desarrollada con Django y Python, con interfaz HTML/CSS. No hay demo pública: solo está el código. <a href="https://github.com/SoutaGeuberth/E-Fly" target="_blank" rel="noopener">Ver código en GitHub ↗</a></dd></div>
             </dl>
           </article>
         </div>
         <dl class="campos extra">
-          <div class="campo"><dt>Cursos complementarios</dt><dd class="linea linea-larga">[Curso, centro y fecha]</dd></div>
-          <div class="campo"><dt>Certificaciones</dt><dd class="linea linea-larga">[Título, licencia o certificado; añade la copia en docs/]</dd></div>
-          <div class="campo"><dt>Idiomas</dt><dd class="linea linea-larga">[Idioma y nivel]</dd></div>
+          <div class="campo"><dt>Cursos complementarios</dt><dd class="linea linea-larga">Módulo presencial de Habilidades para la Vida, «APRENDER ES MI MAYOR PODER» · Prosperidad Social, Programa Jóvenes en Acción · 8 semanas, 24 horas, finalizado el 04/11/2022. Trabajó liderazgo, autoconocimiento, empatía, gestión del conflicto, toma de decisiones, comunicación asertiva, resiliencia y trabajo en equipo; estas dos últimas se reflejan también en el capítulo 02. <a class="cert-preview" href="docs/Certificado_Habilidades_Para_La_Vida_redacted.pdf" target="_blank" rel="noopener" aria-label="Abrir la versión pública del certificado de este curso en PDF"><img src="assets/img/certificado-preview.jpg" alt="Certificado de participación en el módulo de Habilidades para la Vida; al pulsar se abre el PDF" width="360" height="255"></a></dd></div>
+          <div class="campo"><dt>Idiomas</dt><dd class="linea linea-larga">Español: nativo. Inglés: B2 · Certificate of Academic Knowledge in English, Centro Colombo Americano (Pereira–Cartago), 18/10/2017. <a class="cert-preview" href="docs/Certificado_Ingles_B2_redacted.pdf" target="_blank" rel="noopener" aria-label="Abrir la versión pública del certificado de inglés B2 en PDF"><img src="assets/img/ingles-b2-preview.jpg" alt="Certificado de inglés B2 del Centro Colombo Americano; al pulsar se abre el PDF" width="360" height="505"></a></dd></div>
         </dl>
       </div>
     </section>
@@ -216,25 +223,17 @@
         <span class="numero" aria-hidden="true">05</span>
         <p class="eyebrow">Capítulo</p>
         <h2 id="experiencia-title">Mi experiencia</h2>
-        <p class="descripcion">Prácticas, experiencia laboral o colaboraciones. Si no la tienes, usa proyectos académicos.</p>
+        <p class="descripcion">Prácticas, experiencia laboral o colaboraciones.</p>
       </div>
-      <div class="capitulo-cuerpo">
+      <div class="capitulo-cuerpo cuerpo-claro">
         <article class="ficha">
           <p class="eyebrow">Experiencia 01</p>
           <dl class="campos">
-            <div class="campo"><dt>Puesto</dt><dd class="linea">[Puesto]</dd></div>
-            <div class="campo"><dt>Empresa o proyecto</dt><dd class="linea">[Organización]</dd></div>
-            <div class="campo"><dt>Fechas</dt><dd class="linea">[Inicio – fin]</dd></div>
-            <div class="campo"><dt>Funciones</dt><dd class="linea linea-larga">[Qué hiciste, con qué tecnologías]</dd></div>
-            <div class="campo"><dt>Resultado</dt><dd class="linea linea-larga">[Qué aportó o qué aprendiste]</dd></div>
-          </dl>
-        </article>
-        <article class="ficha extra">
-          <p class="eyebrow">Experiencia 02 (opcional)</p>
-          <dl class="campos">
-            <div class="campo"><dt>Puesto</dt><dd class="linea">[Puesto o colaboración]</dd></div>
-            <div class="campo"><dt>Fechas</dt><dd class="linea">[Inicio – fin]</dd></div>
-            <div class="campo"><dt>Detalle</dt><dd class="linea linea-larga">[Una frase con resultado]</dd></div>
+            <div class="campo"><dt>Puesto</dt><dd class="linea">Desarrollador de software junior · prácticas profesionales</dd></div>
+            <div class="campo"><dt>Empresa o proyecto</dt><dd class="linea">PETI Soluciones Productivas SAS · Pereira, Colombia</dd></div>
+            <div class="campo"><dt>Fechas</dt><dd class="linea">26/02/2024 – 25/08/2024</dd></div>
+            <div class="campo"><dt>Funciones</dt><dd class="linea linea-larga">Desarrollo y mantenimiento de aplicaciones en Python, .NET y JavaScript; consultas, integraciones y operaciones CRUD con MySQL y PostgreSQL; actualización y migración de sistemas; módulos de Odoo personalizados con XML; colaboración en funcionalidades con ASP.NET en C#. Control de versiones con Git y GitHub.</dd></div>
+            <div class="campo"><dt>Resultado</dt><dd class="linea linea-larga">Apliqué bases de datos, control de versiones y Odoo en un entorno de empresa; esta experiencia refuerza mi interés por el desarrollo backend y fullstack del capítulo 01. El certificado de PETI acredita las prácticas en Desarrollo de Software; el cargo de «junior» es el que figura en mi CV y en LinkedIn. <a class="cert-preview" href="docs/Certificado_PETI_Practicas_redacted.pdf" target="_blank" rel="noopener" aria-label="Abrir la versión pública del certificado de prácticas de PETI en PDF"><img src="assets/img/peti-practicas-preview.jpg" alt="Certificado de prácticas profesionales en PETI Soluciones Productivas; al pulsar se abre el PDF" width="360" height="466"></a></dd></div>
           </dl>
         </article>
       </div>
@@ -246,9 +245,9 @@
         <span class="numero" aria-hidden="true">06</span>
         <p class="eyebrow">Capítulo</p>
         <h2 id="contacto-title">Contacto</h2>
-        <p class="descripcion">Solo datos profesionales. Evita información personal innecesaria.</p>
+        <p class="descripcion">Email, GitHub, LinkedIn y CV.</p>
       </div>
-      <div class="capitulo-cuerpo">
+      <div class="capitulo-cuerpo cuerpo-oscuro">
         <dl class="campos">
           <div class="campo"><dt>Email profesional</dt><dd class="linea"><a href="mailto:js.albarracina@gmail.com">js.albarracina@gmail.com</a></dd></div>
           <div class="campo"><dt>GitHub</dt><dd class="linea"><a href="https://github.com/jhonatan-albarracin" target="_blank" rel="noopener">github.com/jhonatan-albarracin</a></dd></div>
@@ -282,31 +281,71 @@
         <div class="capitulo-cuerpo">
           <div class="cuadros">
             <article class="cuadro"><h3>Fortalezas</h3><ol class="numeradas">
-              <li class="linea">[Fortaleza 1 + por qué]</li><li class="linea">[Fortaleza 2 + por qué]</li><li class="linea">[Fortaleza 3 + por qué]</li><li class="linea">[Fortaleza 4 + por qué]</li><li class="linea">[Fortaleza 5 + por qué]</li><li class="linea">[Fortaleza 6 + por qué]</li>
+              <li class="linea">Ingeniería de Sistemas y Computación (UTP) más DAW en curso: base teórica y especialización web actual a la vez.</li>
+              <li class="linea">Seis meses de prácticas reales en PETI (26/02–25/08/2024): Python, .NET, JavaScript, MySQL/PostgreSQL, Odoo y Git en entorno de empresa.</li>
+              <li class="linea">Dos proyectos públicos verificables: miCita documentada y el formulario con demo; permiten ver código y resultado sin depender de una entrevista.</li>
+              <li class="linea">Promedio 4,0/5,0 y diploma de Estudiante Distinguido: acreditan constancia y resultados académicos.</li>
+              <li class="linea">Inglés B2 del Centro Colombo Americano y certificado de Habilidades para la Vida: respaldan comunicación y competencias transversales.</li>
+              <li class="linea">Portafolio en GitHub Pages con enlaces revisados: demuestra capacidad de documentar y mantener la evidencia accesible.</li>
             </ol></article>
             <article class="cuadro"><h3>Debilidades</h3><ol class="numeradas">
-              <li class="linea">[Debilidad 1 + por qué]</li><li class="linea">[Debilidad 2 + por qué]</li><li class="linea">[Debilidad 3 + por qué]</li><li class="linea">[Debilidad 4 + por qué]</li><li class="linea">[Debilidad 5 + por qué]</li><li class="linea">[Debilidad 6 + por qué]</li>
+              <li class="linea">DAW en curso hasta 06/2027: todavía no puedo acreditar el título terminado.</li>
+              <li class="linea">miCita sigue en análisis y diseño: la muestra es documentación, no un producto funcionando.</li>
+              <li class="linea">JavaScript a nivel básico en el CV: es la tecnología que más necesito consolidar.</li>
+              <li class="linea">Solo una experiencia laboral verificada (PETI, seis meses): mi recorrido profesional sigue siendo corto.</li>
+              <li class="linea">El título de ingeniería requiere validación formal; todavía no está completada.</li>
+              <li class="linea">Las prácticas con Flask/MongoDB y Node.js/Socket.IO están en repositorios, pero aún no explicadas en el portafolio.</li>
             </ol></article>
             <article class="cuadro"><h3>Oportunidades</h3><ol class="numeradas">
-              <li class="linea">[Oportunidad 1 + por qué]</li><li class="linea">[Oportunidad 2 + por qué]</li><li class="linea">[Oportunidad 3 + por qué]</li><li class="linea">[Oportunidad 4 + por qué]</li><li class="linea">[Oportunidad 5 + por qué]</li><li class="linea">[Oportunidad 6 + por qué]</li>
+              <li class="linea">Publicar aquí esta evidencia me permite que un reclutador la consulte sin pedir copias por correo.</li>
+              <li class="linea">Los proyectos que muestro aquí —miCita documentada y el formulario con demo— me permiten enseñar código y resultado sin depender solo del CV.</li>
+              <li class="linea">La documentación de miCita que dejo aquí me permite mostrar análisis y diseño aunque la implementación siga abierta.</li>
+              <li class="linea">El objetivo de multinacional que aparece en mi perfil me da una dirección clara para la búsqueda.</li>
+              <li class="linea">El diploma, el inglés B2 y los certificados expuestos aquí me permiten acreditar nivel y constancia cuando me los pidan.</li>
+              <li class="linea">Las prácticas con Flask/MongoDB y Node.js/Socket.IO que tengo en repositorios amplían lo que puedo mostrar más allá de los dos proyectos.</li>
             </ol></article>
             <article class="cuadro"><h3>Amenazas</h3><ol class="numeradas">
-              <li class="linea">[Amenaza 1 + por qué]</li><li class="linea">[Amenaza 2 + por qué]</li><li class="linea">[Amenaza 3 + por qué]</li><li class="linea">[Amenaza 4 + por qué]</li><li class="linea">[Amenaza 5 + por qué]</li><li class="linea">[Amenaza 6 + por qué]</li>
+              <li class="linea">Competencia por puestos junior con más experiencia: solo puedo acreditar seis meses.</li>
+              <li class="linea">Si el CV y este portafolio muestran fechas distintas, se debilita la credibilidad de lo que expongo aquí.</li>
+              <li class="linea">Algunas ofertas exigen el DAW terminado; hasta 06/2027 solo consta que está en curso.</li>
+              <li class="linea">La maqueta de miCita puede confundirse con una captura real si se muestra sin su etiqueta.</li>
+              <li class="linea">Un nivel básico de JavaScript puede notarse en pruebas técnicas, aunque el resto del stack esté más consolidado.</li>
+              <li class="linea">E-Fly pertenece a otra cuenta de GitHub: presentarlo como trabajo propio sería incorrecto.</li>
             </ol></article>
           </div>
           <h3 class="subtitulo">Matriz CAME</h3>
           <div class="cuadros came">
             <article class="cuadro"><h3>C · Corregir</h3><ol class="numeradas">
-              <li class="linea">[Acción 1]</li><li class="linea">[Acción 2]</li><li class="linea">[Acción 3]</li><li class="linea">[Acción 4]</li><li class="linea">[Acción 5]</li><li class="linea">[Acción 6]</li>
+              <li class="linea">Cerrar la implementación de miCita y sustituir la maqueta por una captura real.</li>
+              <li class="linea">Practicar JavaScript con ejercicios semanales publicados en un repositorio.</li>
+              <li class="linea">Tramitar la validación formal del título de ingeniería y reflejar en CV y web solo el estado ya acreditado.</li>
+              <li class="linea">Terminar el DAW y mantener las fechas actualizadas en CV y web a la vez.</li>
+              <li class="linea">Buscar una segunda colaboración verificable que amplíe la experiencia.</li>
+              <li class="linea">Etiquetar siempre qué es maqueta y qué es captura real en cada proyecto.</li>
             </ol></article>
             <article class="cuadro"><h3>A · Adaptar</h3><ol class="numeradas">
-              <li class="linea">[Acción 1]</li><li class="linea">[Acción 2]</li><li class="linea">[Acción 3]</li><li class="linea">[Acción 4]</li><li class="linea">[Acción 5]</li><li class="linea">[Acción 6]</li>
+              <li class="linea">Revisar CV y web antes de cada envío para que fechas y tecnologías coincidan.</li>
+              <li class="linea">Aclarar en la exposición que miCita es documentación en curso, no una demo.</li>
+              <li class="linea">Citar E-Fly como proyecto de otra cuenta, nunca como trabajo propio.</li>
+              <li class="linea">Redactar el resumen en inglés cuando la oferta lo pida, apoyándome en el B2 que acredito en el portafolio.</li>
+              <li class="linea">Presentar los seis meses de PETI como experiencia real, sin exagerarlos.</li>
+              <li class="linea">Destacar backend o frontend según lo que pida la oferta, usando solo tecnologías que aparecen en mi CV y portafolio.</li>
             </ol></article>
             <article class="cuadro"><h3>M · Mantener</h3><ol class="numeradas">
-              <li class="linea">[Acción 1]</li><li class="linea">[Acción 2]</li><li class="linea">[Acción 3]</li><li class="linea">[Acción 4]</li><li class="linea">[Acción 5]</li><li class="linea">[Acción 6]</li>
+              <li class="linea">Revisar periódicamente que los enlaces del portafolio sigan funcionando.</li>
+              <li class="linea">Mantener el código de los dos proyectos y la demo del formulario accesibles.</li>
+              <li class="linea">Conservar enlazados el diploma, el inglés B2 y los dos certificados.</li>
+              <li class="linea">Seguir mostrando las competencias transversales del capítulo 02.</li>
+              <li class="linea">Publicar commits y documentación con regularidad en los repositorios.</li>
+              <li class="linea">Mantener coherentes CV y web.</li>
             </ol></article>
             <article class="cuadro"><h3>E · Explotar</h3><ol class="numeradas">
-              <li class="linea">[Acción 1]</li><li class="linea">[Acción 2]</li><li class="linea">[Acción 3]</li><li class="linea">[Acción 4]</li><li class="linea">[Acción 5]</li><li class="linea">[Acción 6]</li>
+              <li class="linea">Usar el portafolio como carta de presentación en cada candidatura.</li>
+              <li class="linea">Usar la carta de recomendación de PETI para acreditar adaptabilidad y trabajo en equipo en entrevistas.</li>
+              <li class="linea">Usar el análisis del estado del arte de miCita para argumentar decisiones técnicas en entrevistas.</li>
+              <li class="linea">Aportar el certificado de Habilidades para la Vida como evidencia de competencias transversales en procesos de selección.</li>
+              <li class="linea">Aprovechar el B2 y el diploma para perfiles internacionales o multinacionales.</li>
+              <li class="linea">Difundir el portafolio y los repositorios desde LinkedIn y el CV.</li>
             </ol></article>
           </div>
         </div>

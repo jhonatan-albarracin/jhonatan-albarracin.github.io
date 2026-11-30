@@ -753,6 +753,521 @@ El usuario preguntó qué proyectos podían entrar. Se consultaron las API públ
 - [x] Las siete URL nuevas (2 repos, 1 demo, enlaces internos) se comprobaron: la demo del formulario carga y los repos existen.
 - [x] Los quince campos de las dos fichas contienen datos reales verificados en GitHub; cero huecos en `#proyectos`.
 - [x] Los códigos 0612–0615 se acompañan de sus nombres oficiales (BOE) para que un evaluador ajeno al ciclo los entienda.
-- [ ] Si miCita avanza, sustituir «sin captura todavía» por una captura o demo real.
+- [x] Sustituido «sin captura todavía» por una maqueta conceptual debidamente etiquetada (iteración 20).
 - [ ] El usuario rellena los capítulos 04–05 y el resto del apéndice.
 - [ ] El usuario hace los commits / `push`.
+
+---
+
+## 27. Iteración 20 · maqueta conceptual para miCita (29/11/2026)
+
+El usuario generó con ChatGPT una maqueta de la interfaz de miCita y pidió una revisión visual. El modelo de texto no pudo ver el PNG, así que se cambió temporalmente a un modelo con visión (`nemotron-3.5-super-vl-free`) para inspeccionarlo. La revisión confirmó que el texto en español («miCita», «Mañana», «Tarde», «Disponible», «Reservar», días y horas) está escrito correctamente y que no hay fotos, personas, sombras, degradados, 3D ni esquinas redondeadas. El fondo medido es RGB(248, 248, 243), prácticamente el `#f7f7f4` de la plantilla.
+
+| Cambio | Detalle |
+| --- | --- |
+| Imagen | `assets/img/micita-mockup.jpg`: original de 1672×941 y 1,2 MB reducido a 1200×675 y 79 KB (JPEG q88, remuestreo bicúbico). |
+| Honestidad | La ficha 01 sustituye «sin captura todavía» por la maqueta con `figcaption` «Maqueta conceptual; la aplicación está en desarrollo» y enlace a tamaño completo. No se presenta como captura real. |
+| CSS | `.captura img { width: 100%; height: auto; }` y estilo propio para `figcaption`; el ancho de la ficha da unos 300 px de alto en escritorio, frente a los 150 px que hacían ilegible la composición. `styles.css?v=18`. |
+| Documentos | `README.md` y `GUION_EXPOSICION.md` actualizados: la maqueta se menciona como conceptual, nunca como evidencia de la aplicación terminada. |
+
+### Verificación
+
+- [x] La imagen optimizada existe y pesa 79 KB; el original se conserva fuera del repositorio.
+- [x] `check-links.js`: 30 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [x] El `alt` y el `figcaption` identifican la imagen como maqueta, no como captura.
+- [ ] El usuario rellena los capítulos 04–05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 28. Iteración 21 · captura real del proyecto 02 (29/11/2026)
+
+El usuario aportó una captura del otro proyecto. Se revisó con el modelo con visión: es una página real funcionando, titulada «Crea una Nueva Cuenta», con los campos Nombre, Apellido, (Segundo Apellido), Fecha de nacimiento (`dd/mm/aaaa`), Correo Electrónico, Nueva Contraseña y Repite la Contraseña, el botón «Crear cuenta», el enlace «Volver» y la columna «Bienvenido». El icono nativo del calendario y los bordes de los `<input>` confirman que es una captura de la demo, no un diseño. Todos los campos están vacíos: no hay nombres, correos, teléfonos ni direcciones reales que ocultar.
+
+| Cambio | Detalle |
+| --- | --- |
+| Imagen | `assets/img/formulario-alta.jpg`: PNG original de 2544×1585 y 323 KB reducido a 1200×748 y 54 KB (JPEG q92, remuestreo bicúbico). |
+| Ficha 02 | El enlace suelto se sustituye por la captura con `alt` descriptivo y un `figcaption` que la identifica como «Captura real de la demo terminada» y conserva el enlace a GitHub Pages. |
+| CSS | Sin reglas nuevas: se reutilizan `.captura img` y `.captura figcaption` de la iteración 20. `styles.css?v=19` para forzar la recarga. |
+| Documentos | `README.md` y `GUION_EXPOSICION.md` distinguen la maqueta conceptual de miCita de la captura real del formulario. |
+
+### Verificación
+
+- [x] La captura existe, pesa 54 KB y no muestra datos personales.
+- [x] `check-links.js`: 30 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [x] El `alt` describe el formulario y el `figcaption` no lo presenta como evidencia de miCita.
+- [ ] El usuario rellena los capítulos 04–05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 29. Iteración 22 · capítulo 04 completado (29/11/2026)
+
+El usuario aportó los datos de sus estudios y un certificado en PDF. Ante la duda entre 08/2018 y 06/2018 para el inicio de la ingeniería, confirmó que se mantiene **06/2018**, la fecha del CV corregido. El repositorio `SoutaGeuberth/E-Fly` se comprobó por API: existe, es público, está escrito en Python/HTML/CSS (proyecto Django con `manage.py` y la app `todo`), tiene `has_pages: false` y no tiene home page, así que encaja con «solo está el código, sin demo».
+
+| Campo | Contenido escrito |
+| --- | --- |
+| Estudios 01 | Grado Superior en Desarrollo de Aplicaciones Web, CIFP La Laboral (Gijón), 09/2025 – 06/2027 (fin previsto, en curso). Proyecto relevante: miCita, con enlace a la documentación ya publicada. |
+| Estudios 02 | Ingeniería de Sistemas y Computación, Universidad Tecnológica de Pereira, 06/2018 – 12/2024. Detalle: promedio 4,0/5,0 y Diploma de Estudiante Distinguido (la mención ya figuraba en el CV, no se inventa otra). Proyecto relevante: E-Fly, con enlace al código y aviso explícito de que no hay demo pública. |
+| Cursos complementarios | Módulo presencial de Habilidades para la Vida, «APRENDER ES MI MAYOR PODER», de Prosperidad Social / Jóvenes en Acción; 8 semanas y 24 horas, finalizado el 04/11/2022. Se enumeran las competencias del certificado. |
+| Certificaciones | Se nombra el certificado y se enlaza la copia en `docs/Certificado_Habilidades_Para_La_Vida.pdf`. El usuario fue avisado de que el PDF original contiene su número de documento y confirmó expresamente que quería publicarlo completo. El modelo con visión no pudo leer el PDF por su codificación de glifos; se renderizó con la API `Windows.Data.Pdf` y se transcribió la imagen resultante. |
+| Idiomas | Español nativo e inglés B2, coherente con la portada y el CV. Queda pendiente el nombre del centro emisor si el usuario quiere añadirlo. |
+
+### Verificación
+
+- [x] Las dos fichas de estudios y los tres campos extra ya no tienen huecos; los huecos totales bajan de 70 a 67.
+- [x] `check-links.js`: 32 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [x] El usuario autorizó publicar el certificado original completo con su número de documento; queda registrado en esta iteración.
+- [ ] El usuario rellena el capítulo 05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 30. Iteración 23 · miniatura del certificado como enlace (29/11/2026)
+
+El usuario pidió que «el link sea la propia imagen» en vez de un texto suelto. Se renderizó el PDF con `Windows.Data.Pdf` (2000×1418) y se generó `assets/img/certificado-preview.jpg` a 360×255 y 11 KB. En el campo «Certificaciones» de `#formacion`, la miniatura es ahora el `<a>` que abre el PDF; el `alt` lo describe y el `aria-label` indica que se abre el documento.
+
+| Cambio | Detalle |
+| --- | --- |
+| HTML | El enlace de texto «Ver certificado (PDF) ↗» se sustituye por `<a class="cert-preview">` con la imagen dentro, apuntando al mismo PDF. |
+| CSS | `.cert-preview` limita el ancho a 240 px, añade borde y resalta en hover; `styles.css?v=20`. |
+| Imagen | La miniatura muestra el certificado original, incluido el número de documento, según la autorización del usuario registrada en la iteración 22. |
+
+### Verificación
+
+- [x] `check-links.js`: 33 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [x] La miniatura pesa 11 KB y sus dimensiones declaradas coinciden con el archivo.
+- [ ] El usuario rellena el capítulo 05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 31. Iteración 24 · sin duplicar el curso en «Certificaciones» (29/11/2026)
+
+El usuario señaló que, si «Cursos complementarios» y «Certificaciones» son cosas distintas, no debía repetirse en ambas la descripción del curso. Se elimina la frase «Certificado de participación en ese módulo, emitido por Prosperidad Social y Jóvenes en Acción el 04/11/2022» del campo «Certificaciones»: ahora ese campo contiene solo la miniatura enlazada al PDF. El texto del curso vive únicamente en «Cursos complementarios»; en «Certificaciones» solo queda el `alt` necesario para que la imagen sea accesible.
+
+### Verificación
+
+- [x] `check-links.js`: 33 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario rellena el capítulo 05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 32. Iteración 25 · una sola entrada para el curso y su certificado (29/11/2026)
+
+El usuario precisó su duda: no era solo que el texto estuviera repetido, sino por qué la misma actividad valía como «curso complementario» **y** como «certificación». Se le aclaró que un curso puede existir sin certificación y una certificación puede no ser un curso, pero en este caso el módulo sí tiene certificado: la solución limpia es contarlo una vez y usar el certificado como prueba. La miniatura enlazada al PDF se movió al final del campo «Cursos complementarios» y se eliminó por completo la fila «Certificaciones». Cuando el usuario aporte el centro del inglés B2, ese título podrá ocupar una entrada de certificación realmente distinta.
+
+### Verificación
+
+- [x] `check-links.js`: 33 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario rellena el capítulo 05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 33. Iteración 26 · certificación de inglés B2 (29/11/2026)
+
+El usuario aportó `Adobe Scan 29 nov 2026.pdf`. Se renderizó con `Windows.Data.Pdf` (2500×3504) y se transcribió con visión: *Certificate of Academic Knowledge in English*, nivel «B2 initial for young learners», emitido por el Centro Colombo Americano (Pereira–Cartago) el 18/10/2017 a nombre de Jhonatan Stiven Albarracín Agudelo. El PDF incluye el número de documento 1.004.678.998; se publica completo por la misma autorización que el usuario dio al certificado anterior, y queda registrado aquí. Se creó `assets/img/ingles-b2-preview.jpg` (360×505, 40 KB) y se reintrodujo el campo «Certificaciones» con **este título**, distinto del curso de habilidades, más la miniatura como enlace al PDF. «Idiomas» sigue indicando solo español nativo e inglés B2.
+
+| Archivo | Contenido |
+| --- | --- |
+| `docs/Certificado_Ingles_B2.pdf` | Original, 209 KB. Contiene el número de documento. |
+| `assets/img/ingles-b2-preview.jpg` | Miniatura que abre el PDF; `alt` y `aria-label` descriptivos. |
+| `index.html` | Campo «Certificaciones» con centro, nivel y fecha; se reutiliza `.cert-preview`. |
+
+### Verificación
+
+- [x] `check-links.js`: sin enlaces rotos y sin teléfonos en `index.html`.
+- [x] El certificado del curso sigue únicamente en «Cursos complementarios».
+- [ ] El usuario rellena el capítulo 05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 34. Iteración 27 · el título de inglés vive en «Idiomas» (29/11/2026)
+
+El usuario señaló que para el nivel de inglés ya existe la sección «Idiomas», así que volver a crear una fila «Certificaciones» repetía el dato. Se elimina esa fila y se integran el centro, el nombre del título, la fecha y la miniatura enlazada al final de «Idiomas». El capítulo 04 queda con tres campos: «Cursos complementarios» (curso + su certificado), «Idiomas» (nivel + título que lo acredita) y las dos fichas de estudios. No hay campo «Certificaciones» porque no queda ninguna certificación distinta que listar.
+
+### Verificación
+
+- [x] `check-links.js`: 34 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [x] `index.html` ya no contiene el texto «Certificaciones».
+- [ ] El usuario rellena el capítulo 05 y el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 35. Iteración 28 · capítulo 05 completado (29/11/2026)
+
+El usuario aportó `Documento de Jhonatan S..pdf`: una carta de PETI Soluciones Productivas SAS que certifica prácticas profesionales en el área de Desarrollo de Software del 26/02/2024 al 25/08/2024, firmada por Paulo Cesar Velazquez Velasquez (representante legal). Se renderizó con `Windows.Data.Pdf` y se transcribió con visión. El documento no indica cargo ni funciones; el puesto de «Desarrollador de software junior» sale del CV corregido y de LinkedIn, y las tareas del CV. Se escribe esa distinción en el propio campo «Resultado» para no atribuir al certificado datos que no contiene. Se elimina la tarjeta «Experiencia 02 (opcional)» porque no hay una segunda experiencia verificada.
+
+El PDF contiene la cédula del usuario, la dirección y dos teléfonos de la empresa, su correo y su NIT, además de una firma manuscrita. El usuario fue avisado y eligió publicarlo completo; véase la iteración 29.
+
+| Campo | Contenido escrito |
+| --- | --- |
+| Puesto | Desarrollador de software junior · prácticas profesionales |
+| Empresa o proyecto | PETI Soluciones Productivas SAS · Pereira, Colombia |
+| Fechas | 26/02/2024 – 25/08/2024 (fechas exactas del certificado; el CV decía 02/2024 – 08/2024) |
+| Funciones | Python, .NET y JavaScript; MySQL/PostgreSQL; migraciones; Odoo con XML; ASP.NET en C#; Git/GitHub (del CV). |
+| Resultado | Aplicación real de bases de datos, control de versiones y Odoo; conexión con el interés backend/fullstack del capítulo 01 y aclaración de la fuente de cada dato. |
+
+### Verificación
+
+- [x] `check-links.js`: 34 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [x] Los huecos del POPE bajan de 67 a 59; el capítulo 05 ya no tiene corchetes.
+- [x] Decisión sobre el certificado de PETI: publicarlo completo (iteración 29).
+- [ ] El usuario rellena el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 36. Iteración 29 · certificado de PETI publicado (29/11/2026)
+
+Se preguntó al usuario si quería publicar la carta de PETI. Se le avisó de que contiene su cédula, la dirección de la empresa, dos teléfonos, el correo `gerencia@peti.com.co`, el NIT 901.076.860-2 y una firma manuscrita; eligió **publicarla completa**. Se copió a `docs/Certificado_PETI_Practicas.pdf` (99 KB) y se generó `assets/img/peti-practicas-preview.jpg` (360×466, 19 KB) desde el render de 2500×3235. La miniatura es el enlace al PDF dentro del campo «Resultado» de `#experiencia`, con `alt` y `aria-label` descriptivos y reutilizando `.cert-preview`.
+
+### Verificación
+
+- [x] `check-links.js`: sin enlaces rotos y sin teléfonos en `index.html` (el `check-links.js` solo detecta el patrón del teléfono del usuario en la web; los teléfonos de la empresa están dentro del PDF).
+- [x] `README.md` documenta el PDF y la miniatura, con aviso de los datos que contiene.
+- [ ] El usuario rellena el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 37. Iteración 30 · patrón claro/oscuro en los capítulos 03–06 (29/11/2026)
+
+El usuario pidió que se quitara «Si no la tienes, usa proyectos académicos.» de la descripción del capítulo 05 y que se continuara la alternancia negro/blanco de los capítulos 00–02: pidió arreglar el 03 y pasar el 04 a negro. Se aplica el patrón completo —03 claro, 04 oscuro, 05 claro, 06 oscuro— con dos clases nuevas en `.capitulo-cuerpo`: `.cuerpo-claro` y `.cuerpo-oscuro`. La regla oscura cubre fichas, cuadros, capturas, `dt`, `linea`, enlaces, reglas y miniaturas; la barra roja y los `eyebrow` rojos se conservan. Se añaden excepciones de impresión para que todo salga en blanco y negro. Hoja de estilos a `v=21`.
+
+### Verificación
+
+- [x] La frase «Si no la tienes, usa proyectos académicos.» ya no aparece en `index.html`.
+- [x] `README.md` describe la alternancia 00–06.
+- [x] Revisión visual final en el navegador: fondos blanco/negro/blanco/negro en 03–06, texto legible y barras rojas visibles.
+- [ ] El usuario rellena el resto del apéndice.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 38. Iteración 31 · apéndice A1: DAFO + CAME (29/11/2026)
+
+El usuario pidió quitar «Solo datos profesionales. Evita información personal innecesaria.» de la descripción de `#contacto` (la sustituye por «Email, GitHub, LinkedIn y CV.») y empezar el apéndice A por **A1**. Se rellenan los cuatro cuadrantes DAFO y los cuatro bloques CAME con **seis elementos explicados cada uno**, como exige el nivel máximo de la rúbrica (0,5 puntos). Todo se apoya en datos ya verificados en el sitio y en el CV: ingeniería + DAW, prácticas en PETI, dos proyectos públicos, promedio 4,0/5,0, inglés B2, certificados, repositorios de prácticas, maqueta etiquetada, fechas 06/2018 y riesgo de los PDF con documento. No se introduce ninguna empresa, herramienta ni logro nuevo.
+
+| Bloque | Criterio usado |
+| --- | --- |
+| Fortalezas | Formación combinada, experiencia real, proyectos verificables, logro académico, idiomas y portafolio con enlaces revisados. |
+| Debilidades | DAW en curso, miCita sin implementar, JavaScript básico, una sola experiencia, título de ingeniería aún sin validar y prácticas sin explicar. |
+| Oportunidades | GitHub Pages, repositorios públicos, documentación de miCita, objetivo profesional, certificados enlazados y prácticas convertibles en fichas. |
+| Amenazas | Competencia junior, fechas desincronizadas, título aún no terminado, maqueta confundible, PDF con datos y autoría de E-Fly. |
+| CAME | Seis acciones por bloque derivadas de los cuadrantes anteriores. |
+
+### Verificación
+
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [x] Los huecos del POPE bajan de 59 a 11; quedan A2, A3 y A4.
+- [x] `MATRIZ_EVALUACION.md` actualizada: DAFO/CAME marcado como ✔.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 39. Iteración 32 · debilidad sobre la validación del título (29/11/2026)
+
+El usuario pidió sustituir en «Debilidades» la frase «E-Fly no tiene demo pública, solo código en otra cuenta: no sirve como muestra completa y propia» por una referencia a la validación pendiente del título de ingeniería. La primera redacción decía «Todavía no he validado el título de ingeniería: es un trámite que tengo pendiente y en el que aún no me he puesto»; el usuario pidió disimularla. Se probó «La validación formal del título de ingeniería está aún pendiente: todavía no puedo presentarlo como credencial cerrada», que no le convenció, y se eligió finalmente «El título de ingeniería requiere validación formal; todavía no está completada». Es la opción más neutral: afirma el hecho sin exponer que el trámite no se ha iniciado. E-Fly sigue mencionado en «Proyecto relevante» de Estudios 02, en «Amenazas» y en una acción de «Adaptar»: el usuario no pidió cambiar esas referencias y siguen siendo correctas porque describen la autoría del repositorio, no la falta de demo.
+
+### Verificación
+
+- [x] La frase anterior ya no aparece en `index.html`; la nueva, más discreta, está en el quinto elemento de «Debilidades».
+- [ ] El usuario decide si quiere añadir una acción CAME sobre iniciar la validación del título.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 40. Iteración 33 · dos oportunidades reescritas (30/11/2026)
+
+El usuario pidió pulir el segundo elemento de «Oportunidades»: en vez de nombrar solo `proyectoDAW` y `proyectoFormulario`, prefiere hablar de los «distintos proyectos públicos subidos a GitHub». Además preguntó qué significaba «Diploma, inglés B2 y certificados ya están enlazados: no hace falta pedirlos por correo para acreditarlos» y si se refería a los capítulos 05 y 06. Se aclaró que las pruebas clicables están en el 01 (diploma), el 04 (B2 y certificado de Habilidades), el 05 (certificado de PETI) y el CV en el 06, y que la frase quería decir que se pueden consultar sin solicitar copias por email. Se reescribe como «Diploma, títulos y certificados se consultan directamente en el portafolio (capítulos 01, 04 y 05), sin pedir copias por correo» para evitar la confusión.
+
+### Verificación
+
+- [x] `check-links.js`: sin enlaces rotos y sin teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 41. Iteración 34 · el DAFO habla de la persona, no del sitio (30/11/2026)
+
+El usuario preguntó si el DAFO era sobre el POPE o sobre él y por qué las referencias a los capítulos 05 y 06 resultaban confusas. Se le aclaró que el análisis evalúa su empleabilidad: el portafolio es el escaparate donde se demuestra, no el objeto analizado; el propio guion de exposición ya habla de «la combinación de ingeniería y DAW» y de «proyectos aún sin cerrar», es decir, de la persona. Las seis oportunidades se reescriben para que el sujeto sea él: «me da una vía», «tengo en GitHub», «me permite», «contar con… me permite», «amplían el material que puedo mostrar». Desaparece la enumeración de capítulos y la descripción de enlaces del sitio.
+
+### Verificación
+
+- [x] Las seis líneas de «Oportunidades» empiezan o se centran en el usuario, no en el funcionamiento de la web.
+- [x] `check-links.js`: sin enlaces rotos y sin teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 42. Iteración 35 · el DAFO es sobre lo mío expuesto aquí (30/11/2026)
+
+El usuario matizó la iteración 34: no se trata de él en abstracto ni del sitio como objeto, sino de **su perfil tal como queda expuesto en el POPE**. Se reescriben las seis oportunidades para que cada una parta de una evidencia concreta que aparece en la web y vuelva a él como sujeto: «Publicar aquí esta evidencia me permite…», «Los proyectos que muestro aquí… me permiten…», «La documentación de miCita que dejo aquí…», «El objetivo de multinacional que aparece en mi perfil…», «El diploma, el inglés B2 y los certificados expuestos aquí…» y «Las prácticas… que tengo en repositorios amplían lo que puedo mostrar…». Desaparecen las referencias a capítulos y la descripción de funciones del sitio; se conserva el «aquí / expuesto aquí / mi perfil» para dejar claro que el análisis se apoya en lo que el portafolio muestra.
+
+### Verificación
+
+- [x] Las seis oportunidades siguen siendo seis, tienen «yo / aquí / mi perfil» como eje y no enumeran capítulos.
+- [x] `check-links.js`: sin enlaces rotos y sin teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 43. Iteración 36 · amenaza de fechas sin el detalle interno (30/11/2026)
+
+El usuario cuestionó la amenaza «Desincronizar fechas entre CV y web (como pasó con 06/2018 y 08/2018) resta credibilidad». Se le explicó que el riesgo es real —si el CV y el portafolio muestran fechas distintas, quien lee duda de lo expuesto— pero que el paréntesis con `06/2018` y `08/2018` era un detalle de nuestro proceso de corrección y no debía publicarse. Se reescribe como «Si el CV y este portafolio muestran fechas distintas, se debilita la credibilidad de lo que expongo aquí», manteniendo el foco en su perfil expuesto sin revelar el historial de edición.
+
+### Verificación
+
+- [x] `08/2018` ya no aparece en `index.html`; la fecha vigente sigue siendo `06/2018` en el CV y en la web.
+- [x] `check-links.js`: sin enlaces rotos y sin teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 44. Iteración 37 · matizar la amenaza sobre el número de documento (30/11/2026)
+
+El usuario preguntó si había algún problema con mostrar su cédula de Colombia en los PDF y cómo se sabe entonces que es él. Se le explicó que no es un error ni una prohibición: el número es un dato personal que refuerza la identificación, pero al publicarse queda expuesto a quien descargue el archivo. La identidad del certificado se apoya sobre todo en el nombre, el emisor, la fecha y la firma; el número de documento es un identificador adicional que él ya autorizó publicar. **No se cambia la decisión de publicar los tres PDF completos.** Se reescribe la amenaza como «Mostrar mi número de documento en los certificados ayuda a identificarme, pero deja un dato personal expuesto a quien descarga el PDF», eliminando el tono de advertencia «conviene revisarlos antes de compartirlos».
+
+### Verificación
+
+- [x] La amenaza sigue siendo una de las seis y ya no aconseja ocultar ni revisar los PDF.
+- [x] `check-links.js`: sin enlaces rotos y sin teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 45. Iteración 38 · PDF redactados por el usuario, publicados tal cual (30/11/2026)
+
+El usuario preparó manualmente `Certificado_Habilidades_Para_La_Vida_redacted.pdf`, `Certificado_Ingles_B2_redacted.pdf` y `Certificado_PETI_Practicas_redacted.pdf`. Se renderizó cada uno y se revisó con visión: en los tres la cédula `1.004.678.998` está cubierta y el contenido esencial sigue legible. Se le informó de lo que quedaba expuesto —números de libro/folio/certificado en el inglés; NIT, dirección, teléfonos, correo, firma y nombre del representante en PETI— y eligió **publicar tal cual**, sin que yo añada más tapones.
+
+Se quitaron del repositorio los tres PDF originales (las copias completas siguen en `C:\Users\jhonatan\Documents\certificados_originales_POPE`) para que no se sirvan desde GitHub Pages. Los enlaces de `index.html` pasan a los archivos `_redacted.pdf`, los `aria-label` dicen «versión pública» y las miniaturas se regeneraron desde los renders de esos mismos PDF. La amenaza del DAFO se ajusta: la cédula ya no aparece y el original queda disponible en privado. `README.md` documenta qué sigue visible en cada archivo.
+
+### Verificación
+
+- [x] Tres PDF `_redacted.pdf` enlazados; los originales ya no están en `docs/`.
+- [x] Miniaturas regeneradas desde las versiones publicadas.
+- [x] Búsqueda de bytes: los PDF publicados no contienen `1004678998`, `gerencia@peti.com.co`, teléfonos, NIT ni `Paulo Cesar`.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 46. Iteración 39 · diploma público redactado por el usuario (30/11/2026)
+
+El usuario añadió `docs/diploma_estudiante_distinguido_redacted.pdf` y dos copias del diploma original con nombres automáticos (`1735267313005.pdf` y `1735267313005 (1).pdf`). La revisión visual confirmó que la versión redactada tapa solo el número `1004678998` y deja legibles el nombre, «Estudiante Distinguido», el promedio 4,0, la Universidad Tecnológica de Pereira y la fecha 17/12/2024; las firmas visibles son de las autoridades, no del estudiante. Los dos archivos `1735267313005*` son el original sin tapar, con la cédula expuesta.
+
+Se respaldaron esos dos originales en `C:\Users\jhonatan\Documents\certificados_originales_POPE` con nombres descriptivos y se quitaron de `docs/` para que no se sirvan desde GitHub Pages. Se regeneró `assets/img/diplomaDistinguido.jpg` (802×567) desde el PDF redactado, porque la imagen anterior mostraba el documento. El capítulo 01 muestra esa vista previa y abre el PDF redactado; se ajustaron `alt` y `aria-label`. `README.md` documenta el cambio y la ubicación de los originales.
+
+### Verificación
+
+- [x] El diploma redactado se ve legible y sin cédula; el JPG anterior sí la mostraba.
+- [x] Los dos PDF originales del diploma ya no están en el repositorio, pero sí en la carpeta de respaldo.
+- [x] Búsqueda de bytes: el diploma publicado no contiene `1004678998`.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 47. Iteración 40 · amenaza coherente con el aviso al compartir originales (30/11/2026)
+
+El usuario señaló que la quinta amenaza («La cédula ya no aparece en los certificados publicados; si alguien necesita el original, lo tengo guardado fuera de la web para entregarlo en privado») no encajaba con la acción de Adaptar «Mantener los PDF con datos sensibles solo donde están autorizados y avisar al compartirlos»: hablaba de entregar el original en privado sin mencionar el aviso. Se reescribe como «Compartir un original con datos sensibles sin avisar de su contenido puede exponer la cédula que ya no aparece en la web», para que la amenaza y la acción digan lo mismo. No cambian los PDF ni sus enlaces.
+
+### Verificación
+
+- [x] La amenaza sigue siendo una de las seis y ya no contradice la acción de Adaptar.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 48. Iteración 41 · otra redacción para la amenaza de los originales (30/11/2026)
+
+El usuario pidió cambiar de nuevo la quinta amenaza y buscar otra formulación. Se sustituye por «Si se comparte el PDF original en vez de la versión pública, se divulgan datos personales que ya no están en el portafolio». Así el riesgo se plantea como el envío del archivo equivocado, sin repetir la acción de Adaptar ni nombrar la cédula. Los PDF y los enlaces siguen intactos.
+
+### Verificación
+
+- [x] La amenaza sigue siendo una de las seis y no repite literalmente la acción de Adaptar.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 49. Iteración 42 · amenaza de otra índole para el quinto lugar (30/11/2026)
+
+El usuario volvió a pedir otra opción. Como el cuidado de los PDF con datos sensibles ya está recogido en la acción de Adaptar, se libera ese quinto lugar y se ocupa con un riesgo distinto del perfil, basado en el CV: «Un nivel básico de JavaScript puede notarse en pruebas técnicas, aunque el resto del stack esté más consolidado». No se inventa nada: el propio CV marca JavaScript como básico y la acción de Corregir ya prevé practicarlo. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] La amenaza es distinta de las otras cinco y no duplica la acción de Adaptar.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 50. Iteración 43 · otra acción de Corregir (30/11/2026)
+
+El usuario pidió cambiar «Convertir las prácticas de Flask/MongoDB y Node.js/Socket.IO en fichas explicadas». Se sustituye por «Tramitar la validación formal del título de ingeniería y reflejar en CV y web solo el estado ya acreditado», que responde a la debilidad «El título de ingeniería requiere validación formal; todavía no está completada» y no duplica las otras cinco acciones de Corregir. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Corregir siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 51. Iteración 44 · precisar de quién son los datos sensibles (30/11/2026)
+
+El usuario aclaró que el dato sensible es su documento, no el de la empresa. Se cambia la cuarta acción de Adaptar, que decía «Mantener los PDF con datos sensibles solo donde están autorizados y avisar al compartirlos», por «Conservar los originales con mi cédula solo en la carpeta autorizada y avisar antes de compartirlos». Así se nombra el dato concreto y se evita tratar como sensibles los datos de contacto del emisor que aparecen en las versiones públicas. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] La acción ya no dice «datos sensibles» de forma ambigua.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 52. Iteración 45 · otra acción de Adaptar (30/11/2026)
+
+El usuario pidió cambiar «Responder según pregunten código o resultado, como prevé el guion de exposición». Se sustituye por «Aclarar que la multinacional es una meta y no un puesto ya conseguido cuando pregunten por el objetivo», que recoge lo que el guion ya indica para el turno de preguntas y no duplica las otras cinco acciones de Adaptar. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Adaptar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 53. Iteración 46 · otra acción de Adaptar sin hablar de documentos (30/11/2026)
+
+El usuario pidió cambiar «Conservar los originales con mi cédula solo en la carpeta autorizada y avisar antes de compartirlos». Se sustituye por «Redactar el resumen en inglés cuando la oferta lo pida, apoyándome en el B2 que acredito en el portafolio», que usa una evidencia real del perfil y no duplica las otras cinco acciones de Adaptar. Desaparece del CAME toda referencia a los originales; la decisión sobre los PDF sigue documentada en `README.md` y `PROCESO.md`. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Adaptar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 54. Iteración 47 · quitar la aclaración redundante del objetivo (30/11/2026)
+
+El usuario señaló que la web ya presenta la multinacional como «objetivo», así que la acción «Aclarar que la multinacional es una meta y no un puesto ya conseguido cuando pregunten por el objetivo» era redundante. Se sustituye por «Separar la ingeniería terminada del DAW en curso al hablar de formación, sin presentar ambos como títulos cerrados», basada en las fechas reales del perfil (ingeniería hasta 12/2024; DAW en curso hasta 06/2027) y distinta de las otras cinco acciones de Adaptar. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Adaptar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 55. Iteración 48 · otra acción de Adaptar (30/11/2026)
+
+El usuario pidió cambiar también «Separar la ingeniería terminada del DAW en curso al hablar de formación, sin presentar ambos como títulos cerrados». Se sustituye por «Explicar el promedio 4,0 y el diploma de Estudiante Distinguido como logro académico, no como experiencia profesional», que usa una evidencia real del capítulo 01 y no duplica las otras cinco acciones de Adaptar. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Adaptar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 56. Iteración 49 · otra acción de Adaptar (30/11/2026)
+
+El usuario pidió cambiar de nuevo la sexta acción de Adaptar. Se sustituye por «Destacar backend o frontend según lo que pida la oferta, usando solo tecnologías que aparecen en mi CV y portafolio», para adaptar el énfasis del resumen sin inventar experiencia ni repetir la revisión de fechas. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Adaptar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 57. Iteración 50 · quitar el guion de Mantener (30/11/2026)
+
+Tras aclarar que el guion de exposición no es una entrega exigida, el usuario pidió quitarlo de la sexta acción de Mantener. «Mantener coherentes CV, web y guion de exposición» pasa a ser «Mantener coherentes CV y web». El guion sigue existiendo como documento de apoyo en `docs/`, pero ya no aparece en la matriz CAME. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Ninguna de las seis acciones de Mantener menciona el guion.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 58. Iteración 51 · quitar de Explotar una acción ya cumplida (30/11/2026)
+
+El usuario señaló que «Enlazar la documentación de miCita para mostrar análisis y diseño» ya está hecho en la ficha del proyecto. Se sustituye por «Destacar el promedio 4,0 y el diploma de Estudiante Distinguido en candidaturas que valoren el rendimiento académico», que usa evidencia real del capítulo 01 y no duplica las otras cinco acciones de Explotar. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Explotar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 59. Iteración 52 · tres acciones nuevas en Explotar (30/11/2026)
+
+El usuario pidió cambiar otras tres acciones de Explotar. Se sustituyen por:
+
+| Anterior | Nueva |
+| --- | --- |
+| Destacar el promedio 4,0 y el diploma de Estudiante Distinguido en candidaturas que valoren el rendimiento académico. | Usar la carta de recomendación de PETI para acreditar adaptabilidad y trabajo en equipo en entrevistas. |
+| Presentar el formulario con demo como la muestra terminada. | Emplear la matriz de evaluación para justificar cada criterio del portafolio en la defensa oral. |
+| Publicar nuevas fichas a partir de las prácticas con Flask y Node.js. | Mostrar el historial de iteraciones del portafolio como prueba de trabajo continuo y documentado. |
+
+Las tres se apoyan en evidencia ya enlazada en el portafolio (carta en `#referencias`, matriz y `PROCESO.md` en `#documentos`) y no duplican las otras acciones de Explotar. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Explotar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 60. Iteración 53 · dos acciones nuevas en Explotar (30/11/2026)
+
+El usuario pidió cambiar «Emplear la matriz de evaluación para justificar cada criterio del portafolio en la defensa oral» y «Mostrar el historial de iteraciones del portafolio como prueba de trabajo continuo y documentado». Se sustituyen por «Usar el análisis del estado del arte de miCita para argumentar decisiones técnicas en entrevistas» y «Aportar el certificado de Habilidades para la Vida como evidencia de competencias transversales en procesos de selección». Ambas usan evidencia real ya presente en el portafolio y no duplican las otras cuatro acciones de Explotar. No cambian los PDF ni los enlaces.
+
+### Verificación
+
+- [x] Las seis acciones de Explotar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+

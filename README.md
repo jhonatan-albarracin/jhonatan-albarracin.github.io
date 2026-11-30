@@ -1,8 +1,8 @@
 # jhonatan-albarracin.github.io
 
-**POPE** (Portafolio Personal para la Empleabilidad) en construcción. Ya están rellenados `00 · Portada`, `01 · Sobre mí`, `02 · Competencias`, `03 · Proyectos` y `06 · Contacto`; los capítulos 04–05 y el apéndice siguen con huecos por completar.
+**POPE** (Portafolio Personal para la Empleabilidad) en construcción. Ya están rellenados `00 · Portada`, `01 · Sobre mí`, `02 · Competencias`, `03 · Proyectos`, `04 · Formación`, `05 · Experiencia` y `06 · Contacto`; solo el apéndice sigue con huecos por completar.
 
-Formato: **minimalista suizo**. Rejilla de 12 columnas, tipografía sans en mayúsculas, mucho espacio en blanco, reglas gruesas y un solo acento rojo. Sin tarjetas redondeadas, sombras ni iconos. Paleta: blanco roto, negro y rojo `#b3261e`. Las fichas con barra roja alternan claridad: el capítulo 00 es negro, el 01 blanco y el 02 negro de nuevo.
+Formato: **minimalista suizo**. Rejilla de 12 columnas, tipografía sans en mayúsculas, mucho espacio en blanco, reglas gruesas y un solo acento rojo. Sin tarjetas redondeadas, sombras ni iconos. Paleta: blanco roto, negro y rojo `#b3261e`. Las fichas con barra roja alternan claridad: 00 negro, 01 blanco, 02 negro, 03 blanco, 04 negro, 05 blanco y 06 negro.
 
 ## Estructura del sitio
 
@@ -10,7 +10,7 @@ Formato: **minimalista suizo**. Rejilla de 12 columnas, tipografía sans en may�
 #portada       00 · Identidad profesional (rellenado: nombre, título, puesto, frase y fecha)
 #sobre-mi      01 · Presentación y objetivo + imagen del diploma (rellenado)
 #competencias  02 · 8 técnicas, 4 personales, 3 autodidactas y evidencia (rellenado)
-#proyectos     03 · miCita (en curso) + Formulario de alta (terminado y con demo), rellenados
+#proyectos     03 · miCita (en curso, maqueta) + Formulario de alta (terminado, demo y captura real), rellenados
 #formacion     04 · Titulación, cursos, certificaciones e idiomas
 #experiencia   05 · Prácticas, empleos o colaboraciones
 #contacto      06 · Email, GitHub, LinkedIn y CV (rellenado; sin teléfono en la web)
@@ -23,11 +23,16 @@ Todo lo que aparece entre corchetes `[…]` y sobre una línea es un hueco. Sust
 
 ```text
 .
-├── index.html                     # Portafolio (capítulos 00–02 y 06 rellenados)
+├── index.html                     # Portafolio (capítulos 00–06 rellenados)
 ├── assets/
 │   ├── css/styles.css             # Estilo suizo, responsive, print
 │   ├── js/main.js                 # Índice móvil + sección activa al desplazarse
-│   ├── img/diplomaDistinguido.jpg # Prueba del logro del capítulo 01
+│   ├── img/diplomaDistinguido.jpg # Vista previa del diploma; abre el PDF público
+│   ├── img/micita-mockup.jpg      # Maqueta conceptual de miCita (no es una captura real)
+│   ├── img/formulario-alta.jpg    # Captura real de la demo del proyecto 02
+│   ├── img/certificado-preview.jpg # Miniatura de la versión pública; es el enlace al PDF
+│   ├── img/ingles-b2-preview.jpg  # Miniatura de la versión pública; es el enlace al PDF
+│   ├── img/peti-practicas-preview.jpg # Miniatura de la versión pública; es el enlace al PDF
 │   └── favicon.svg
 ├── robots.txt
 ├── sitemap.xml
@@ -39,6 +44,10 @@ Todo lo que aparece entre corchetes `[…]` y sobre una línea es un hueco. Sust
 │   ├── Rúbrica exposicón  oral del portafolio.docx
 │   ├── CV_Jhonatan_Albarracin.pdf # CV corregido, sin la entrada ficticia
 │   ├── CV_Jhonatan_Albarracin_CORREGIDO.md
+│   ├── Certificado_Habilidades_Para_La_Vida_redacted.pdf # Cédula oculta; resto intacto
+│   ├── Certificado_Ingles_B2_redacted.pdf # Cédula oculta; números de serie visibles
+│   ├── Certificado_PETI_Practicas_redacted.pdf # Cédula oculta; datos del emisor visibles
+│   ├── diploma_estudiante_distinguido_redacted.pdf # Cédula oculta; resto intacto
 │   ├── presentación.pdf
 │   ├── 01_INSTRUCCIONES_POPE.md
 │   ├── 02_RUBRICA_POPE.md
@@ -48,6 +57,8 @@ Todo lo que aparece entre corchetes `[…]` y sobre una línea es un hueco. Sust
 ├── PROCESO.md                     # Bitácora, incluye los diseños descartados
 └── README.md
 ```
+
+Los PDF publicados (tres certificados y el diploma) son las versiones preparadas manualmente por el usuario: la cédula está oculta y el resto del contenido se conserva tal cual, por decisión expresa suya. La vista previa del diploma se generó desde su PDF redactado. Los originales completos están fuera del repositorio, en `C:\Users\jhonatan\Documents\certificados_originales_POPE`.
 
 ## Ver en local
 
@@ -70,7 +81,7 @@ El repositorio `jhonatan-albarracin.github.io` sirve la rama `main` desde la ra�
 
 ## Antes de publicar
 
-- Rellenar los capítulos 04–05.
+- Rellenar el capítulo 05.
 - Completar el apéndice (DAFO/CAME con 6 elementos explicados por bloque, marca, referencias y el resto de documentos).
 - Usar `docs/04_GUIA_FICHA_PRACTICA.md` como checklist final.
 - No publicar datos personales innecesarios; el teléfono es opcional.
