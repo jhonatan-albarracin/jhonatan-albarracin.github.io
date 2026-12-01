@@ -1,6 +1,6 @@
 # jhonatan-albarracin.github.io
 
-**POPE** (Portafolio Personal para la Empleabilidad) en construcción. Ya están rellenados `00 · Portada`, `01 · Sobre mí`, `02 · Competencias`, `03 · Proyectos`, `04 · Formación`, `05 · Experiencia` y `06 · Contacto`; solo el apéndice sigue con huecos por completar.
+**POPE** (Portafolio Personal para la Empleabilidad) en construcción. Ya están rellenados `00 · Portada` a `06 · Contacto`; en el apéndice están terminados A1 (DAFO + CAME), A2 (marca) y A3 (documentos), y solo falta A4 (referencias).
 
 Formato: **minimalista suizo**. Rejilla de 12 columnas, tipografía sans en mayúsculas, mucho espacio en blanco, reglas gruesas y un solo acento rojo. Sin tarjetas redondeadas, sombras ni iconos. Paleta: blanco roto, negro y rojo `#b3261e`. Las fichas con barra roja alternan claridad: 00 negro, 01 blanco, 02 negro, 03 blanco, 04 negro, 05 blanco y 06 negro.
 
@@ -14,7 +14,7 @@ Formato: **minimalista suizo**. Rejilla de 12 columnas, tipografía sans en may�
 #formacion     04 · Titulación, cursos, certificaciones e idiomas
 #experiencia   05 · Prácticas, empleos o colaboraciones
 #contacto      06 · Email, GitHub, LinkedIn y CV (rellenado; sin teléfono en la web)
-#apendice      A · DAFO/CAME (A1), marca (A2), documentos (A3), referencias (A4)
+#apendice      A1 DAFO/CAME, A2 marca, A3 documentos y A4 referencias
 ```
 
 Todo lo que aparece entre corchetes `[…]` y sobre una línea es un hueco. Sustitúyelo por información real; si algún apartado no aplica, déjalo marcado como “pendiente” en vez de inventar datos.
@@ -81,8 +81,8 @@ El repositorio `jhonatan-albarracin.github.io` sirve la rama `main` desde la ra�
 
 ## Antes de publicar
 
-- Rellenar el capítulo 05.
-- Completar el apéndice (DAFO/CAME con 6 elementos explicados por bloque, marca, referencias y el resto de documentos).
+- Completar A4 (referencias): nombre, cargo, contacto y un testimonio real con permiso.
+- Comprobar que `docs/CV_Jhonatan_Albarracin.pdf` coincide con `docs/CV_Jhonatan_Albarracin_CORREGIDO.md`.
 - Usar `docs/04_GUIA_FICHA_PRACTICA.md` como checklist final.
-- No publicar datos personales innecesarios; el teléfono es opcional.
+- El teléfono no se publica en la web; solo aparece en el CV para el proceso de selección.
 - Los commits los hace el usuario.

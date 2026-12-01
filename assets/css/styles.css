@@ -57,7 +57,7 @@ a { color: var(--ink); }
 
 /* ---------- Huecos ---------- */
 .eyebrow { margin: 0 0 12px; font: 700 0.72rem var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
-.linea { display: block; min-height: 1.5em; padding-bottom: 6px; border-bottom: 1px solid var(--ink); color: var(--blank); font-style: italic; font-size: 0.95rem; }
+.linea { display: block; min-height: 1.5em; padding-bottom: 6px; border-bottom: 1px solid var(--ink); color: var(--blank); font-style: italic; font-size: 1rem; line-height: 1.55; letter-spacing: 0; text-wrap: pretty; }
 .linea-larga { min-height: 3.4em; }
 .campos { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 24px; }
 .campo { grid-column: span 6; display: block; border-top: 1px solid var(--line); padding: 14px 0 18px; }
@@ -192,14 +192,24 @@ a { color: var(--ink); }
 .cuerpo-oscuro .cuadro h3 { border-bottom-color: #fff; }
 .cuerpo-oscuro .cert-preview { border-color: rgba(255, 255, 255, 0.32); background: #fff; }
 
+/* A1: DAFO en blanco y CAME en negro, como dos bloques seguidos */
+.cuerpo-claro + .cuerpo-oscuro { margin-top: 32px; }
+.cuerpo-oscuro .cuadros { border-top-color: rgba(255, 255, 255, 0.4); border-left-color: rgba(255, 255, 255, 0.4); }
+.cuerpo-oscuro > .subtitulo:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+/* En A1 el texto está relleno: se lee como dato, no como hueco en cursiva */
+#analisis .cuerpo-claro .linea { color: var(--ink); border-bottom-color: var(--line); font-style: normal; }
+/* A2 también está relleno: mismos valores en tinta, sin aspecto de plantilla */
+#marca .linea { color: var(--ink); border-bottom-color: var(--line); font-style: normal; }
+#marca .capitulo-cuerpo > .subtitulo:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+
 /* ---------- Capítulos ---------- */
 .capitulo { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; padding: 66px 0; border-bottom: 1px solid var(--ink); scroll-margin-top: 60px; }
 .capitulo-cabecera { grid-column: span 4; align-self: start; }
 .numero { display: inline-grid; place-items: center; width: 42px; height: 42px; margin-bottom: 18px; background: var(--accent); color: #fff; font: 800 0.9rem var(--sans); letter-spacing: 0; }
 .capitulo h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); line-height: 1.45; text-transform: uppercase; margin-bottom: 14px; }
-.descripcion { color: var(--muted); font-size: 0.92rem; max-width: 30ch; }
+.descripcion { color: var(--muted); font-size: 0.95rem; line-height: 1.55; letter-spacing: 0; max-width: 34ch; text-wrap: pretty; }
 .capitulo-cuerpo { grid-column: span 8; }
-.capitulo-cuerpo > p { color: var(--muted); font-size: 0.92rem; }
+.capitulo-cuerpo > p { color: var(--muted); font-size: 0.95rem; line-height: 1.6; letter-spacing: 0; }
 
 /* Competencias */
 .grupos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
@@ -226,11 +236,12 @@ a { color: var(--ink); }
 /* DAFO y CAME */
 .subtitulo { margin: 40px 0 16px; font: 800 0.8rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; border-top: 5px solid var(--ink); padding-top: 12px; }
 .cuadros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 2px solid var(--ink); border-left: 1px solid var(--line); }
-.cuadros.came { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+/* Cuatro bloques CAME en 2×2: a cuatro columnas cada frase queda en ~140 px y 7 líneas */
+.cuadros.came { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cuadro { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 22px; background: var(--sheet); }
 .cuadro h3 { font: 800 0.8rem var(--sans); letter-spacing: 0.1em; text-transform: uppercase; padding-bottom: 10px; margin-bottom: 14px; border-bottom: 2px solid var(--ink); }
 .numeradas { counter-reset: fila; }
-.numeradas li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 8px; margin-bottom: 10px; }
+.numeradas li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 8px; margin-bottom: 12px; }
 .numeradas li::before { counter-increment: fila; content: counter(fila, decimal-leading-zero); font: 800 0.7rem var(--sans); color: var(--accent); padding-top: 3px; }
 .documentos li { margin-bottom: 14px; }
 
@@ -248,7 +259,6 @@ a { color: var(--ink); }
   .portada { padding: 60px 0 70px; }
   .portada-campos { border-top: 8px solid var(--accent); padding: 28px; }
   .capitulo { gap: 26px; }
-  .cuadros.came { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 760px) {
@@ -278,4 +288,5 @@ a { color: var(--ink); }
   .panel-oscuro .grupo h3, .panel-oscuro .linea { color: #000; opacity: 1; }
   .cuerpo-claro, .cuerpo-oscuro, .cuerpo-oscuro .ficha, .cuerpo-oscuro .cuadro, .cuerpo-oscuro .captura { background: #fff; color: #000; border-color: #000; }
   .cuerpo-oscuro .linea, .cuerpo-oscuro a, .cuerpo-oscuro .campo dt, .cuerpo-oscuro .eyebrow, .cuerpo-oscuro .captura figcaption { color: #000; opacity: 1; }
+  .cuerpo-oscuro .cuadros, .cuerpo-oscuro .cuadro h3, .cuerpo-oscuro .subtitulo { border-color: #000; }
 }

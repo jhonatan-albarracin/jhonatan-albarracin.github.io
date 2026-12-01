@@ -2,7 +2,7 @@
 
 Registro continuo del trabajo realizado para crear este **Portafolio Personal para la Empleabilidad (POPE)**. Sirve como bitácora para el centro, como memoria técnica para Jhonatan y como guía para mantener el sitio.
 
-**Repositorio central:** `C:\Users\Estudiante.MAQUETAPA_EDU\Documents\DAW2\IPEI\jhonatan-albarracin.github.io`
+**Repositorio central:** `C:\Users\jhonatan\Documents\proyectos\jhonatan-albarracin.github.io`
 **Destino de publicación:** `https://jhonatan-albarracin.github.io/`
 **Fecha de inicio:** 18 de noviembre de 2026
 
@@ -91,7 +91,7 @@ Cada sección corresponde a un requisito del documento `POPE.docx` o a un criter
 | `index.html` | Estructura semántica, textos y enlaces del portafolio. |
 | `assets/css/styles.css` | Sistema visual, responsive, print y `prefers-reduced-motion`. |
 | `assets/js/main.js` | Menú móvil y copia de email. |
-| `docs/CV_Jhonatan_Albarracin_CORREGIDO.md` | CV en texto sin la entrada ficticia; base para exportar el PDF definitivo. |
+| `docs/CV_Jhonatan_Albarracin_CORREGIDO.md` | CV en texto sin la entrada ficticia; versión de consulta del PDF publicado. |
 | `assets/favicon.svg`, `robots.txt`, `sitemap.xml` | Icono y metadatos para buscadores; evitan peticiones 404 durante la auditoría. |
 | `PROCESO.md` | Esta bitácora. |
 | `docs/01_INSTRUCCIONES_POPE.md` | Instrucciones extraídas del DOCX original. |
@@ -130,7 +130,7 @@ Comprobaciones realizadas antes de dar por terminada la entrega:
 - [x] La web es de una sola columna en móvil y el menú se abre/cierra con `aria-expanded`.
 - [x] `skip-link`, `:focus-visible`, `aria-live` y `prefers-reduced-motion` están presentes.
 - [x] No se usa `innerHTML` con datos externos ni se cargan scripts de terceros.
-- [x] Las cifras del CV (4,0/5,0; 6 meses; B2) coinciden entre web y el CV corregido. El PDF original conserva una entrada ficticia y dejó de ser la fuente de la web.
+- [x] Las cifras del CV (4,0/5,0; 6 meses; B2) coinciden entre web y el CV corregido. Desde la iteración 16, el PDF publicado es la versión corregida, sin la entrada ficticia.
 - [x] Prueba en navegador real: menú móvil abre/cierra, los enlaces del menú navegan y cierran el panel, consola sin errores y sin desbordamiento horizontal a 512 px.
 - [x] Lighthouse: accesibilidad 1,00 / buenas prácticas 1,00 / SEO 1,00 sin fallos (tras corregir el nombre accesible del enlace de marca).
 - [ ] Verificar el despliegue en GitHub Pages después del `push`.
@@ -138,11 +138,11 @@ Comprobaciones realizadas antes de dar por terminada la entrega:
 ### Prueba local recomendada
 
 ```powershell
-cd "C:\Users\Estudiante.MAQUETAPA_EDU\Documents\DAW2\IPEI\jhonatan-albarracin.github.io"
+cd "C:\Users\jhonatan\Documents\proyectos\jhonatan-albarracin.github.io"
 python -m http.server 8000
 ```
 
-Abrir `http://localhost:8000/` y revisar menú, enlaces y vista móvil (F12 → device toolbar).
+Abrir `http://localhost:8000/` y revisar menú, enlaces y vista móvil (F12 → device toolbar). Si Python no está instalado, abre `index.html` directamente o usa cualquier servidor estático local.
 
 ---
 
@@ -163,7 +163,7 @@ git commit -m "POPE: portafolio personal, DAFO/CAME y documentación del proceso
 git push origin main
 ```
 
-> No se hizo `push` automático: publicar deja los datos personales accesibles en internet y conviene que Jhonatan revise el resultado antes.
+> No se hizo `push` automático: publicar deja los datos personales accesibles en internet y conviene que Jhonatan revise el resultado antes. El primer `push` lo hizo el usuario el 30/11/2026 (commit `c31fc6b`); los cambios posteriores siguen sin commitear.
 
 ---
 
@@ -179,12 +179,12 @@ git push origin main
 
 ## 8. Pendientes concretos
 
-1. Escanear y añadir copias del diploma de Estudiante Distinguido y del permiso de residencia.
-2. Cerrar la demo de `proyectoDWES` con README y despliegue.
+1. Completar A4 (referencias): decidir si se publican los correos de las dos referencias y si hay un testimonio real con permiso. A3 (documentos) ya tiene sus seis enlaces.
+2. Cerrar el primer módulo funcional de miCita y sustituir la maqueta por una captura real.
+3. Comprobar que `docs/CV_Jhonatan_Albarracin.pdf` coincide con `CV_Jhonatan_Albarracin_CORREGIDO.md` y sustituirlo si no.
 4. Ensayar el guion de exposición tres veces con cronómetro.
-5. Revisar el impacto de publicar teléfono y correos de referencias; decide si se mantienen o pasan a “bajo petición”.
-6. Exportar el CV corregido a PDF y sustituir `CV_Jhonatan_Albarracin.pdf` antes de enviar candidaturas.
-7. Mantener los commits bajo control del usuario: esta sesión no debe hacerlos.
+5. Revisar la ortografía y los enlaces antes de exponer.
+6. Mantener los commits y el `push` bajo control del usuario.
 
 ---
 
@@ -194,7 +194,7 @@ Después de revisar la primera versión se recibieron tres observaciones. Se reg
 
 | Observación | Corrección aplicada |
 | --- | --- |
-| “Prácticas de desarrollo web · TechSolutions” era **ficticio**. | Se eliminó el elemento de la línea de tiempo, del guion de exposición y de la matriz. Se creó `docs/CV_Jhonatan_Albarracin_CORREGIDO.md` sin esa entrada. El PDF original se conserva como documento histórico, pero la web ya no lo usa como enlace principal y se avisa de su error. |
+| “Prácticas de desarrollo web · TechSolutions” era **ficticio**. | Se eliminó el elemento de la línea de tiempo, del guion de exposición y de la matriz. Se creó `docs/CV_Jhonatan_Albarracin_CORREGIDO.md` sin esa entrada. El PDF original se conservó al principio como documento histórico, pero en la iteración 16 se sustituyó por el PDF corregido; la web enlaza ese PDF. |
 | En lugar de prácticas, el objetivo es una **multinacional** (Indra, Google, Amazon…). | Se añadió el objetivo en portada, ficha rápida, línea de tiempo (“objetivo · 2027 en adelante”), marca personal, guion y contacto. Siempre redactado como meta, nunca como experiencia ya conseguida. |
 | Demasiado texto, letra pequeña y colores que cansan / cuesta leer. | Se acortaron los textos de casi todas las secciones. Se subió el tamaño base de 16 px a 17 px y el de las listas DAFO/CAME a 1 rem. Se aclararon `--muted` y `--muted-dark`, se elevó el contraste de los comentarios de código y se aumentó el interlineado. El DAFO/CAME mantiene los 6 elementos explicados que exige la rúbrica, pero con frases de una línea. |
 
@@ -1266,6 +1266,134 @@ El usuario pidió cambiar «Emplear la matriz de evaluación para justificar cad
 ### Verificación
 
 - [x] Las seis acciones de Explotar siguen siendo distintas entre sí.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 61. Iteración 54 · A2 separado en marca y plan, y rellenado (30/11/2026)
+
+El usuario pidió separar el lema y los pilares del plan de 90 días, porque los siete campos estaban en un solo bloque y no se distinguían dos partes. A2 queda con dos subtítulos: «Lema y pilares» (lema + tres pilares) y «Plan a 90 días» (tres bloques). Se rellenan los siete campos con datos reales: lema ya usado en el guion; pilares de criterio, evidencia y constancia; y un plan con una tarea por bloque —JavaScript, cierre del primer módulo de miCita y validación del título—. Se elimina la entrevista simulada en inglés que se había colado en el borrador y no correspondía a la acción del CAME. `MATRIZ_EVALUACION.md` marca A2 como completo.
+
+### Verificación
+
+- [x] A2 tiene dos bloques separados y siete campos sin corchetes.
+- [x] El plan de 90 días tiene una tarea por bloque y las tres salen del CAME.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 62. Iteración 55 · redacción del título y revisión de esta bitácora (01/12/2026)
+
+El usuario señaló que «anotar en CV y web solo el estado ya acreditado» no se entendía. Se sustituye en A2 y en la acción de Corregir del CAME por «Iniciar el trámite de validación del título de ingeniería», que dice lo mismo sin la parte confusa.
+
+En la misma revisión se corrige esta bitácora: la ruta del repositorio, el comando de prueba local, la afirmación sobre el CV publicado, el estado del `push` y la lista de pendientes. La lista anterior saltaba el número 3 e incluía tareas ya hechas (diploma) o resueltas (teléfono en la web), y daba A3 por pendiente cuando ya tiene sus seis enlaces.
+
+### Verificación
+
+- [x] El texto del título es idéntico en A2 y en el CAME.
+- [x] La lista de pendientes no repite tareas hechas ni salta números.
+- [x] Secciones 0–62 e iteraciones 2–55 sin saltos.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 63. Iteración 56 · A1 con DAFO en blanco y CAME en negro (01/12/2026)
+
+El usuario pidió arreglar el CSS del apéndice: el DAFO debía quedar sobre fondo blanco y el CAME sobre fondo negro. Hasta ahora A1 era una sección con el fondo de la página y todas sus líneas en gris cursiva, como si siguieran vacías.
+
+| Cambio | Detalle |
+| --- | --- |
+| DAFO | Los cuatro cuadrantes se envuelven en `.cuerpo-claro`: fondo blanco, borde negro y barra roja superior, igual que los capítulos claros. |
+| CAME | La matriz se envuelve en `.cuerpo-oscuro`: fondo `#111318`, texto blanco y barra roja superior. Los dos bloques quedan separados por 32 px. |
+| Texto relleno | Dentro del DAFO, `.linea` deja de ser gris cursiva: pasa a color de tinta y estilo normal, con regla gris suave. Así se lee como dato y no como hueco. El CAME ya lo hacía por la regla general del panel oscuro. |
+| Cabecera del CAME | El subtítulo «Matriz CAME» pierde la regla superior porque ya abre el panel. |
+| Caché | La hoja pasa a `?v=22`. |
+
+La regla nueva está limitada a `#analisis`, de modo que los capítulos 03 y 05 conservan su estilo de líneas. El comportamiento en móvil y en impresión no cambia: los paneles ya tenían sus reglas responsive y `@media print`, y la comprobación no detecta desbordamiento horizontal.
+
+### Verificación
+
+- [x] DAFO con fondo blanco y CAME con fondo `#111318`, separados 32 px.
+- [x] Cuatro cuadrantes en cada bloque y 24 líneas de DAFO legibles en tinta, sin cursiva.
+- [x] Sin desbordamiento horizontal en la vista de escritorio.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 64. Iteración 57 · legibilidad del texto largo (01/12/2026)
+
+El usuario dudó de que la tipografía fuese cómoda con la cantidad de texto que hay. La medición confirmó el problema, sobre todo en el CAME: a cuatro columnas, cada tarjeta quedaba en 183 px, el texto en 139 px y una frase de 79 caracteres ocupaba **siete líneas**. Además, las listas estaban a 15,2 px y las descripciones a 14,7 px, por debajo de los 17 px del cuerpo.
+
+| Ajuste | Antes | Ahora |
+| --- | --- | --- |
+| Bloques CAME | 4 columnas (~139 px de texto) | **2×2** (~321 px de texto); la misma frase pasa de 7 a 3 líneas |
+| Listas y fichas | 15,2 px, interlineado 1,5 | **16 px**, interlineado 1,55, sin `letter-spacing` negativo |
+| Descripciones | 14,7 px, 30 caracteres | **15,2 px**, 34 caracteres, interlineado 1,55 |
+| Separación entre elementos | 10 px | 12 px |
+| Saltos de línea | — | `text-wrap: pretty` en listas y descripciones |
+
+No se cambia la familia tipográfica: sigue la pila Helvetica/Arial del estilo suizo. Tampoco se toca el texto de A2 y A4, que conserva su aspecto de ficha; si se quiere, el siguiente paso sería llevar esos datos rellenos al mismo tratamiento que el DAFO.
+
+### Verificación
+
+- [x] CAME en 2×2: tarjetas de 365 px en escritorio y frases de 3 líneas.
+- [x] Listas a 16 px con interlineado de 24,8 px.
+- [x] Sin desbordamiento horizontal y con el mismo orden en móvil (una columna).
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 65. Iteración 58 · A2 con los datos en tinta (01/12/2026)
+
+El usuario pidió aplicar en A2 el mismo tratamiento de texto que en el DAFO. Los siete campos de marca personal estaban rellenos, pero seguían en gris cursiva y parecían una plantilla sin completar.
+
+| Ajuste | Detalle |
+| --- | --- |
+| Texto | `#marca .linea` pasa a color de tinta y estilo normal; se mantiene la regla inferior, ahora en gris suave. |
+| Alcance | Solo A2. A4 conserva la cursiva gris en los cuatro huecos que siguen entre corchetes. |
+| Caché | La hoja pasa a `?v=24`. |
+
+A2 sigue sobre el fondo de la página, sin panel propio. Si más adelante se quiere que toda la serie de apéndices alterne paneles (A2 claro, A3 oscuro, A4 claro), es un cambio aparte.
+
+### Verificación
+
+- [x] Los siete campos de A2 se leen en tinta y sin cursiva.
+- [x] Los cuatro huecos de A4 siguen marcados en gris cursiva.
+- [x] Sin desbordamiento horizontal.
+- [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 66. Iteración 59 · A2 en blanco y A3 en negro (01/12/2026)
+
+El usuario fijó la alternancia del apéndice: A2 sobre panel blanco y A3 sobre panel negro. Se aplican las clases de panel directamente al `.capitulo-cuerpo`, como ya hacían los capítulos 03–06, en lugar de añadir cajas anidadas.
+
+| Sección | Cambio |
+| --- | --- |
+| A2 · Marca personal | `.cuerpo-claro`: fondo blanco, borde negro y barra roja superior. El primer subtítulo («Lema y pilares») pierde la regla superior para no duplicar la barra del panel. |
+| A3 · Documentos | `.cuerpo-oscuro`: fondo `#111318`, texto y enlaces en blanco y reglas tenues. |
+| Caché | La hoja pasa a `?v=25`. |
+
+A4 sigue sobre el fondo de la página porque todavía tiene cuatro huecos. Cuando se complete, le correspondería el panel blanco para cerrar la alternancia A2 blanco → A3 negro → A4 blanco.
+
+### Verificación
+
+- [x] A2 con fondo `#ffffff` y A3 con fondo `#111318`.
+- [x] Enlaces de A3 en blanco y legibles sobre el panel negro.
+- [x] El primer subtítulo de A2 no duplica la barra roja.
+- [x] Sin desbordamiento horizontal.
 - [x] `check-links.js`: 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
 - [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
 - [ ] El usuario hace los commits / `push`.
