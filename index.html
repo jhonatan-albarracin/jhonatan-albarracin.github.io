@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://jhonatan-albarracin.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <title>Jhonatan Stiven Albarracin Agudelo · Portafolio personal</title>
-  <link rel="stylesheet" href="assets/css/styles.css?v=25">
+  <link rel="stylesheet" href="assets/css/styles.css?v=29">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -384,16 +384,16 @@
           <span class="numero" aria-hidden="true">A3</span>
           <p class="eyebrow">Apéndice</p>
           <h2 id="documentos-title">Documentos</h2>
-          <p class="descripcion">Enlaces a los archivos que acompañan al portafolio.</p>
+          <p class="descripcion">PDFs enlazados en el portafolio: CV, presentación, diploma y certificados.</p>
         </div>
         <div class="capitulo-cuerpo cuerpo-oscuro">
           <ul class="huecos documentos">
             <li class="linea"><a href="docs/CV_Jhonatan_Albarracin.pdf" target="_blank" rel="noopener">CV en PDF</a></li>
-            <li class="linea"><a href="docs/04_GUIA_FICHA_PRACTICA.md">Guía de la ficha de práctica</a></li>
-            <li class="linea"><a href="docs/GUION_EXPOSICION.md">Guion de exposición</a></li>
-            <li class="linea"><a href="PROCESO.md">Proceso de construcción</a></li>
-            <li class="linea"><a href="docs/MATRIZ_EVALUACION.md">Matriz de evaluación</a></li>
             <li class="linea"><a href="docs/presentaci%C3%B3n.pdf" target="_blank" rel="noopener">Presentación de la exposición</a></li>
+            <li class="linea"><a href="docs/diploma_estudiante_distinguido_redacted.pdf" target="_blank" rel="noopener">Diploma de Estudiante Distinguido</a></li>
+            <li class="linea"><a href="docs/Certificado_Habilidades_Para_La_Vida_redacted.pdf" target="_blank" rel="noopener">Certificado de Habilidades para la Vida</a></li>
+            <li class="linea"><a href="docs/Certificado_Ingles_B2_redacted.pdf" target="_blank" rel="noopener">Certificado de inglés B2</a></li>
+            <li class="linea"><a href="docs/Certificado_PETI_Practicas_redacted.pdf" target="_blank" rel="noopener">Certificado de prácticas en PETI</a></li>
           </ul>
         </div>
       </section>
@@ -403,15 +403,13 @@
           <span class="numero" aria-hidden="true">A4</span>
           <p class="eyebrow">Apéndice</p>
           <h2 id="referencias-title">Referencias</h2>
-          <p class="descripcion">Contactos, testimonios y servicio comunitario.</p>
+          <p class="descripcion">Referencias y carta de recomendación.</p>
         </div>
-        <div class="capitulo-cuerpo">
+        <div class="capitulo-cuerpo cuerpo-claro">
           <dl class="campos">
-            <div class="campo"><dt>Referencia 01</dt><dd class="linea">[Nombre, cargo y contacto]</dd></div>
-            <div class="campo"><dt>Referencia 02</dt><dd class="linea">[Nombre, cargo y contacto]</dd></div>
-            <div class="campo"><dt>Testimonio</dt><dd class="linea linea-larga">[Frase real, con permiso de la persona]</dd></div>
+            <div class="campo"><dt>Referencia 01</dt><dd class="linea">Guillermo Roberto Solarte Martínez — Profesor, Universidad Tecnológica de Pereira (Colombia).</dd></div>
+            <div class="campo"><dt>Referencia 02</dt><dd class="linea">Johan Fernando Acuña Pérez — Desarrollador junior en PETI (2024), compañero de equipo.</dd></div>
             <div class="campo"><dt>Carta de recomendación</dt><dd class="linea linea-larga">Prácticas en PETI Soluciones Productivas (02/2024–08/2024); disponible para entregas y entrevistas.</dd></div>
-            <div class="campo"><dt>Servicio comunitario</dt><dd class="linea linea-larga">[Actividad real o “pendiente”]</dd></div>
           </dl>
         </div>
       </section>
@@ -425,6 +423,22 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+    <div class="visor-barra">
+      <p id="visor-titulo" class="visor-titulo">Vista previa</p>
+      <div class="visor-controles">
+        <button type="button" class="visor-btn" data-zoom="-1" aria-label="Reducir vista previa">−</button>
+        <button type="button" class="visor-btn visor-zoom" data-zoom="0" aria-label="Restablecer zoom">100%</button>
+        <button type="button" class="visor-btn" data-zoom="1" aria-label="Ampliar vista previa">+</button>
+        <button type="button" class="visor-btn visor-cerrar" id="visor-cerrar" aria-label="Cerrar vista previa">Cerrar ×</button>
+      </div>
+    </div>
+    <div class="visor-lienzo" id="visor-lienzo">
+      <div class="visor-contenido" id="visor-contenido"></div>
+    </div>
+    <p class="visor-ayuda">Pulsa fuera del documento o Esc para volver al portafolio.</p>
+  </dialog>
+
+  <script src="assets/js/main.js?v=3"></script>
 </body>
 </html>

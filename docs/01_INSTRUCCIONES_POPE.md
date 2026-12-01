@@ -48,20 +48,20 @@ Una vez tengas una copia maestra, personalízala para solicitudes de trabajo y e
 
 | Requisito del documento | Dónde se atiende en el sitio |
 | --- | --- |
-> El sitio se ha convertido en **plantilla vacía**: estos son los lugares donde se escribe cada contenido, aún sin datos personales.
+> El sitio está rellenado con datos reales; esta tabla indica dónde se atiende cada requisito.
 
-| Requisito del documento | Dónde se deja el espacio |
+| Requisito del documento | Dónde se atiende en el sitio |
 | --- | --- |
-| Currículum y datos de contacto | `#portada`, `#sobre-mi`, `#formacion`, `#experiencia`, `#contacto` y hueco para el CV en `#documentos` |
+| Currículum y datos de contacto | `#portada`, `#sobre-mi`, `#formacion`, `#experiencia`, `#contacto` y PDF del CV en `#documentos` |
 | Habilidades en tres categorías | `#competencias` |
 | Información biográfica | `#sobre-mi` |
 | Títulos, licencias y certificaciones | `#formacion` y `#documentos` |
-| Referencias y testimonios | `#referencias` |
+| Referencias y carta de recomendación | `#referencias` (dos referencias y carta de PETI; sin testimonio por falta de frase autorizada) |
 | Muestras de trabajo | `#proyectos` (dos fichas con seis campos) |
-| Servicio comunitario | `#referencias` (hueco preparado, sin inventar datos) |
+| Servicio comunitario | No incluido: no hay actividad de voluntariado documentada |
 | Premios y logros | `#sobre-mi` y `#formacion` |
 | Organización y tabla de contenido | Índice fijo con 00–06 y apéndice; capítulos numerados |
-| Portafolio visual y personalizado | Minimalismo suizo: rejilla de 12 columnas, blanco roto, negro y acento rojo; líneas en blanco para rellenar |
+| Portafolio visual y personalizado | Minimalismo suizo: rejilla de 12 columnas, blanco roto, negro y acento rojo |
 | GitHub Pages | Repositorio `jhonatan-albarracin.github.io` |
 
 ## Ficha de práctica añadida al repositorio

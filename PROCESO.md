@@ -1398,4 +1398,123 @@ A4 sigue sobre el fondo de la página porque todavía tiene cuatro huecos. Cuand
 - [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
 - [ ] El usuario hace los commits / `push`.
 
+---
 
+## 67. Iteración 60 · A3 solo con los PDFs referenciados (01/12/2026)
+
+El usuario pidió que A3 · Documentos mostrara únicamente los PDF que ya se enlazan en el portafolio, sin los archivos Markdown de apoyo.
+
+| Antes | Ahora |
+| --- | --- |
+| CV, guía de la ficha, guion, proceso, matriz y presentación. | CV, presentación, diploma, certificado de Habilidades para la Vida, certificado de inglés B2 y certificado de prácticas en PETI. |
+
+La descripción del capítulo pasa a «PDFs enlazados en el portafolio: CV, presentación, diploma y certificados». Los seis enlaces abren en pestaña nueva con `rel="noopener"`. Se actualiza `docs/GUION_EXPOSICION.md` para que no afirme que la web muestra los archivos Markdown; estos siguen existiendo en `docs/` como documentación de apoyo. No se toca el CSS ni la caché.
+
+### Verificación
+
+- [x] Los seis PDF de A3 existen y son los mismos que se enlazan desde los capítulos 01, 04, 05, 06 y la propia A3.
+- [x] 35 enlaces, 26 anclas, 0 rotos, 0 archivos ausentes y 0 teléfonos en `index.html`.
+- [x] El guion ya describe solo los PDF de A3.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 68. Iteración 61 · A4 sobre panel blanco (01/12/2026)
+
+El usuario pidió la «tarjeta blanca» para A4. Se añade `cuerpo-claro` al `.capitulo-cuerpo` de `#referencias`, con lo que el apéndice cierra la alternancia A2 blanco → A3 negro → A4 blanco. No se toca el CSS: la clase ya existía y solo se aplica aquí.
+
+A4 sigue teniendo cuatro huecos entre corchetes, por lo que sus líneas conservan la cursiva gris de plantilla. La carta de recomendación de PETI también mantiene ese tratamiento hasta que se decida el formato definitivo del apartado.
+
+### Verificación
+
+- [x] `#referencias .capitulo-cuerpo` usa `cuerpo-claro`: fondo blanco, borde negro y barra roja superior.
+- [x] Sin desbordamiento horizontal y sin cambios en móvil ni en impresión.
+- [x] 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre los correos de referencias y el testimonio para A4.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 69. Iteración 62 · referencias nominales en A4 (01/12/2026)
+
+El usuario pidió nombrar a las dos referencias que ya figuran en el CV y en el guion. Se sustituyen los dos corchetes por:
+
+| Campo | Contenido |
+| --- | --- |
+| Referencia 01 | Guillermo Roberto Solarte Martínez — Profesor, Universidad Tecnológica de Pereira (Colombia). |
+| Referencia 02 | Johan Fernando Acuña Pérez — Desarrollador junior en PETI (2024), compañero de equipo. |
+
+No se publican los correos en la web; siguen en el CV. La carta de recomendación de PETI ya estaba rellena. Para que los tres campos reales no se lean como huecos, se añade la clase `linea-dato` y la regla `#referencias .linea-dato`, con tinta y estilo normal. El testimonio y el servicio comunitario siguen en cursiva gris hasta tener contenido real. La hoja pasa a `?v=26`.
+
+### Verificación
+
+- [x] A4 pasa de cuatro huecos a dos: testimonio y servicio comunitario.
+- [x] Las tres líneas rellenas se leen en tinta y sin cursiva; los dos huecos conservan el aspecto de plantilla.
+- [x] 35 enlaces, 26 anclas, 0 rotos, 0 archivos ausentes y 0 teléfonos en `index.html`.
+- [ ] El usuario decide sobre el testimonio y el servicio comunitario.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 70. Iteración 63 · A4 cerrado y CSS simplificado (01/12/2026)
+
+El usuario pidió quitar testimonio y servicio comunitario y arreglar el CSS de A4. Al no haber frase autorizada ni voluntariado documentado, se eliminan ambos campos en lugar de dejar huecos visibles. A4 queda con tres datos reales: dos referencias y la carta de recomendación de PETI.
+
+| Antes | Ahora |
+| --- | --- |
+| Cinco campos: dos referencias, testimonio, carta y servicio comunitario. | Tres campos: dos referencias y carta. |
+| Clase `linea-dato` en tres líneas para diferenciarlas de los huecos. | Regla `#referencias .linea` para todo el apartado; se elimina `linea-dato`. |
+| Descripción «Contactos, testimonios y servicio comunitario». | Descripción «Referencias y carta de recomendación». |
+
+La hoja pasa a `?v=27`. Se actualizan `README.md`, `docs/MATRIZ_EVALUACION.md` y `docs/01_INSTRUCCIONES_POPE.md` para reflejar que el POPE está completo y que esos dos materiales opcionales no se incluyen.
+
+### Verificación
+
+- [x] Cero corchetes en `index.html`; A4 solo muestra datos reales.
+- [x] Las tres líneas de A4 se leen en tinta y sin cursiva, sobre panel blanco.
+- [x] 35 enlaces, 26 anclas, 0 rotos, 0 archivos ausentes y 0 teléfonos.
+- [ ] El usuario revisa ortografía y enlaces antes de exponer.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 71. Iteración 64 · A4 sin texto gris (01/12/2026)
+
+El usuario notó que en A4 seguía habiendo texto gris. La medición en navegador confirmó que los valores (`dd`) ya estaban en `rgb(17, 19, 24)`, pero seguían en `rgb(80, 86, 91)` la etiqueta «Apéndice», la descripción del capítulo y las etiquetas de campo (`dt`). Se añade una regla para `#referencias .eyebrow`, `#referencias .descripcion` y `#referencias .campo dt` con `var(--ink)`. La jerarquía se mantiene por tamaño y peso, no por color. La hoja pasa a `?v=28`.
+
+### Verificación
+
+- [x] Ningún texto de A4 calcula `rgb(80, 86, 91)`; los visibles usan `rgb(17, 19, 24)`, salvo el número sobre fondo rojo.
+- [x] Los tres valores de A4 siguen en tinta y sin cursiva.
+- [x] 35 enlaces, 26 anclas, 0 rotos y 0 teléfonos.
+- [ ] El usuario revisa ortografía y enlaces antes de exponer.
+- [ ] El usuario hace los commits / `push`.
+
+---
+
+## 72. Iteración 65 · visor de PDFs e imágenes sin salir del portafolio (01/12/2026)
+
+El usuario pidió que «los pdf o imágenes solo se abran en vista previa en un zoom y que dando click afuera del documento volvamos al POPE como tal sin salirnos de la página». Se añade un `<dialog>` con un lienzo, controles de zoom y un botón de cierre. Los enlaces locales a `.pdf`, `.jpg`, `.png`, `.webp`, `.gif` y `.svg` se interceptan con `preventDefault()`, y las imágenes sueltas de `assets/img/` también se vuelven ampliables con clic o `Enter`/`Espacio`. Las miniaturas que están dentro de un enlace PDF abren el PDF, no la miniatura; las capturas sin enlace abren la imagen.
+
+| Elemento | Comportamiento |
+| --- | --- |
+| PDF | Se abre en un `<iframe>` dentro del diálogo; el visor del navegador aporta sus propios controles. |
+| Imagen | Se abre en un `<img>` centrado, sin salir de la página. |
+| Zoom | Botones `−`, `100 %` y `+` con niveles 100/125/150/200 %. |
+| Cierre | Clic en el fondo del diálogo, botón «Cerrar ×» o `Esc`; se vacía el contenido al cerrar para liberar el PDF. |
+| Exclusiones | Siguen abriendo normalmente los enlaces `#`, `mailto:`, GitHub, la demo, LinkedIn y los `.md` de apoyo. Con `Ctrl`/`⌘` + clic se conserva la apertura en pestaña nueva. |
+
+El estilo del visor usa la misma paleta (fondo oscuro, marco blanco, barra roja y botones negros), oculta en impresión y respeta `prefers-reduced-motion`. La hoja pasa a `styles.css?v=29` y el script a `main.js?v=3`. Se actualizan `README.md` y `docs/MATRIZ_EVALUACION.md` para documentar el visor.
+
+### Verificación
+
+- [x] Clic en el CV de A3: diálogo abierto, `iframe` con `docs/CV_Jhonatan_Albarracin.pdf`, título «CV en PDF» y zoom inicial 100 %.
+- [x] Botón `+`: etiqueta 125 % y variable `--visor-zoom: 1.25`.
+- [x] Clic en el fondo: diálogo cerrado y contenido vaciado.
+- [x] Clic en la maqueta de miCita: imagen en el visor con título «Maqueta de miCita»; «Cerrar ×» la retira.
+- [x] Clic en la miniatura del diploma: se abre el PDF redactado, no el JPG.
+- [x] Consola del navegador sin errores.
+- [x] 35 enlaces, 0 rotos, 0 archivos ausentes, 0 corchetes y 0 teléfonos en `index.html`.
+- [ ] El usuario comprueba el visor en GitHub Pages tras el `push`.
+- [ ] El usuario hace los commits / `push`.

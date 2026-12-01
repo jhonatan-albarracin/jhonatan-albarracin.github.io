@@ -66,7 +66,7 @@
 
 **Qué se muestra:** secciones `#documentos`, `#referencias` y `#contacto`.
 
-> En la web están el CV, la ficha de práctica con su checklist, el guion, el proceso de construcción y una matriz que relaciona cada criterio de la rúbrica con su evidencia. También incluyo dos referencias: el profesor Guillermo Roberto Solarte y mi compañero Johan Fernando Acuña.
+> En la web están los PDFs que uso como evidencia: el CV, la presentación, el diploma y los tres certificados. El proceso, la matriz y este guion quedan como documentación de apoyo en el repositorio. También incluyo dos referencias: el profesor Guillermo Roberto Solarte y mi compañero Johan Fernando Acuña.
 >
 > Cierro con lo mismo que abro: **ingeniería como base, DAW como especialización**. Estoy disponible para prácticas y primeros puestos junior, con el objetivo de llegar a una multinacional como Indra, Google o Amazon. Gracias; estaré encantado de responder preguntas.
 

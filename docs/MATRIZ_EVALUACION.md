@@ -1,6 +1,6 @@
 # Matriz de evaluación del POPE
 
-> Estado actual: capítulos **00–06 rellenados**; en el apéndice están terminados **A1 (DAFO + CAME)**, **A2 (marca personal)** y **A3 (documentos)**, y falta A4 (referencias). Esta tabla sirve como guía de trabajo y como checklist antes de exponer.
+> Estado actual: capítulos **00–06 rellenados** y apéndice completo: **A1 (DAFO + CAME)**, **A2 (marca personal)**, **A3 (documentos)** y **A4 (referencias)**. Esta tabla sirve como guía de trabajo y como checklist antes de exponer.
 
 | Criterio (rúbrica) | Nivel máximo que se persigue | Hueco preparado en el sitio | Estado |
 | --- | --- | --- | --- |
@@ -9,8 +9,8 @@
 | **Análisis de competencias (0,5)** | 0,25 · “exposición clara y original de competencias, habilidades y logros” | `#competencias`: 8 técnicas, 4 personales, 3 autodidactas y 2 líneas de evidencia | ✔ Datos escritos |
 | **Organización y estructura (1)** | 0,6 · “excepcionalmente bien organizado con estructura clara” | Índice fijo con 00–06 y apéndice; capítulos numerados y `scroll-margin-top` | ✔ Estructura lista |
 | **Gestión de visibilidad y marca personal (1)** | 0,5 · “planificación clara y original” | `#marca`: dos bloques, lema con tres pilares y plan de 90 días | ✔ Contenido completo |
-| **Calidad de la presentación (1)** | 0,6 · “pulida, atractiva y altamente profesional” | CSS propio, sin librerías ni fuentes externas; responsive, print y `prefers-reduced-motion` | ✔ Aplicada |
-| **Exposición oral** | 5 · “compromiso, tiempo, estilo, expresión y lenguaje no verbal” | `docs/GUION_EXPOSICION.md` | ◐ Requiere los datos rellenos |
+| **Calidad de la presentación (1)** | 0,6 · “pulida, atractiva y altamente profesional” | CSS propio, sin librerías ni fuentes externas; responsive, print, `prefers-reduced-motion` y visor de PDFs/imágenes con zoom sin salir de la página | ✔ Aplicada |
+| **Exposición oral** | 5 · “compromiso, tiempo, estilo, expresión y lenguaje no verbal” | `docs/GUION_EXPOSICION.md` | ◐ Preparado; depende de la ejecución en la defensa |
 
 ## Checklist de la ficha de práctica
 
@@ -30,9 +30,9 @@ Fuente: `docs/04_GUIA_FICHA_PRACTICA.md`.
 
 ## Antes de darlo por terminado
 
-1. Sustituir todos los `[texto entre corchetes]` por datos reales.
+1. ✔ No quedan `[texto entre corchetes]` en `index.html`.
 2. Revisar los siete campos de cada una de las dos fichas de proyecto (los seis de la ficha más el enlace).
 3. ✔ Añadir 6 elementos **explicados** por cuadrante DAFO y 6 acciones por bloque CAME (hecho en `#analisis`).
-4. Completar testimonios y servicio comunitario en `#referencias`; si no existen, marcar como “pendiente” sin inventarlos. Cursos y certificaciones ya están en `#formacion`.
+4. ✔ A4 se cierra con dos referencias y la carta de recomendación; no se incluyen testimonio ni servicio comunitario por falta de datos reales. Cursos y certificaciones ya están en `#formacion`.
 5. Revisar que no queden huecos visibles involuntarios y que los enlaces funcionen.
 6. El CV publicado en `docs/CV_Jhonatan_Albarracin.pdf` ya es la versión corregida (sin la entrada ficticia); la versión en texto es `docs/CV_Jhonatan_Albarracin_CORREGIDO.md`. El PDF enlaza desde `#contacto` y `#documentos`; el `.md` queda como versión de consulta.

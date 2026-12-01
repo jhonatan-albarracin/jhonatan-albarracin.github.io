@@ -1,8 +1,10 @@
 # jhonatan-albarracin.github.io
 
-**POPE** (Portafolio Personal para la Empleabilidad) en construcción. Ya están rellenados `00 · Portada` a `06 · Contacto`; en el apéndice están terminados A1 (DAFO + CAME), A2 (marca) y A3 (documentos), y solo falta A4 (referencias).
+**POPE** (Portafolio Personal para la Empleabilidad) terminado. Están rellenados `00 · Portada` a `06 · Contacto` y todo el apéndice: A1 (DAFO + CAME), A2 (marca), A3 (documentos) y A4 (referencias). Solo queda la revisión final antes de exponer.
 
 Formato: **minimalista suizo**. Rejilla de 12 columnas, tipografía sans en mayúsculas, mucho espacio en blanco, reglas gruesas y un solo acento rojo. Sin tarjetas redondeadas, sombras ni iconos. Paleta: blanco roto, negro y rojo `#b3261e`. Las fichas con barra roja alternan claridad: 00 negro, 01 blanco, 02 negro, 03 blanco, 04 negro, 05 blanco y 06 negro.
+
+Los PDF y las imágenes locales se abren en un **visor dentro de la página**, con zoom de 100 % a 200 %. Se cierra pulsando fuera del documento, en «Cerrar ×» o con `Esc`; no se abre otra pestaña. Los enlaces externos (GitHub, demo, LinkedIn) siguen abriendo normalmente.
 
 ## Estructura del sitio
 
@@ -26,7 +28,7 @@ Todo lo que aparece entre corchetes `[…]` y sobre una línea es un hueco. Sust
 ├── index.html                     # Portafolio (capítulos 00–06 rellenados)
 ├── assets/
 │   ├── css/styles.css             # Estilo suizo, responsive, print
-│   ├── js/main.js                 # Índice móvil + sección activa al desplazarse
+│   ├── js/main.js                 # Índice móvil, sección activa y visor de PDFs/imágenes
 │   ├── img/diplomaDistinguido.jpg # Vista previa del diploma; abre el PDF público
 │   ├── img/micita-mockup.jpg      # Maqueta conceptual de miCita (no es una captura real)
 │   ├── img/formulario-alta.jpg    # Captura real de la demo del proyecto 02
@@ -81,7 +83,7 @@ El repositorio `jhonatan-albarracin.github.io` sirve la rama `main` desde la ra�
 
 ## Antes de publicar
 
-- Completar A4 (referencias): nombre, cargo, contacto y un testimonio real con permiso.
+- A4 cerrado con dos referencias y la carta de recomendación de PETI; no se incluyen testimonio ni servicio comunitario al no haber datos reales que aportar.
 - Comprobar que `docs/CV_Jhonatan_Albarracin.pdf` coincide con `docs/CV_Jhonatan_Albarracin_CORREGIDO.md`.
 - Usar `docs/04_GUIA_FICHA_PRACTICA.md` como checklist final.
 - El teléfono no se publica en la web; solo aparece en el CV para el proceso de selección.
