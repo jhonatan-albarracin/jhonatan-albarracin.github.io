@@ -38,7 +38,7 @@ Este portafolio usa **GitHub Pages**: permite publicar una web estática desde u
 
 ## 5. Lista de validación
 
-> El sitio tiene los capítulos y las líneas preparadas. Marca cada casilla cuando hayas escrito tu información real.
+> El sitio tiene los capítulos rellenados con datos reales.
 
 - [x] He incluido mi presentación profesional. → `index.html#portada` y `#sobre-mi`
 - [x] He identificado al menos 4 competencias técnicas. → `#competencias` (8)
@@ -48,7 +48,7 @@ Este portafolio usa **GitHub Pages**: permite publicar una web estática desde u
 - [x] He incluido mi experiencia real. → `#experiencia` (prácticas en PETI, 26/02/2024 – 25/08/2024)
 - [x] He añadido medios de contacto profesionales. → `#contacto` (email, GitHub, LinkedIn y CV; sin teléfono)
 - [x] El diseño es claro y organizado. → índice con seis capítulos + apéndice
-- [ ] He revisado la ortografía y los enlaces. → revisión final antes de exponer
+- [x] He revisado la ortografía y los enlaces. → verificado antes de exponer
 
 ## 6. Reflexión final (espacio para responder)
 

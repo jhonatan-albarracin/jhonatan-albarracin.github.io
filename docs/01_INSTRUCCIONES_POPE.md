@@ -46,8 +46,6 @@ Una vez tengas una copia maestra, personalízala para solicitudes de trabajo y e
 
 ### Cómo se aplicó en este POPE
 
-| Requisito del documento | Dónde se atiende en el sitio |
-| --- | --- |
 > El sitio está rellenado con datos reales; esta tabla indica dónde se atiende cada requisito.
 
 | Requisito del documento | Dónde se atiende en el sitio |
@@ -56,7 +54,7 @@ Una vez tengas una copia maestra, personalízala para solicitudes de trabajo y e
 | Habilidades en tres categorías | `#competencias` |
 | Información biográfica | `#sobre-mi` |
 | Títulos, licencias y certificaciones | `#formacion` y `#documentos` |
-| Referencias y carta de recomendación | `#referencias` (dos referencias y carta de PETI; sin testimonio por falta de frase autorizada) |
+| Referencias y certificado de prácticas | `#referencias` (dos referencias y certificado de PETI; sin testimonio por falta de frase autorizada) |
 | Muestras de trabajo | `#proyectos` (dos fichas con seis campos) |
 | Servicio comunitario | No incluido: no hay actividad de voluntariado documentada |
 | Premios y logros | `#sobre-mi` y `#formacion` |

@@ -1,6 +1,6 @@
 # Guion de exposición oral del POPE
 
-> **Aviso:** el sitio es ahora una plantilla vacía. Este guion es un texto de apoyo con datos de ejemplo: reescríbelo con tu información cuando hayas rellenado los capítulos. Objetivo: **5 minutos**. Se recomienda ensayar tres veces: una leyendo, una cronometrada y una delante de alguien que pregunte al final.
+> **Guion de apoyo:** datos reales del sitio. Objetivo: **5 minutos**. Se recomienda ensayar tres veces: una leyendo, una cronometrada y una delante de alguien que pregunte al final.
 
 ---
 
@@ -54,7 +54,7 @@
 
 > El análisis DAFO no es un adorno. Tengo seis elementos explicados por apartado. Entre las fortalezas, la combinación de ingeniería y DAW; entre las debilidades, proyectos aún sin cerrar y un JavaScript que quiero consolidar. Como oportunidad está GitHub Pages; como amenaza, la competencia por experiencia y las fechas ambiguas.
 >
-> La matriz CAME convierte eso en acciones: **corregir** el cierre de muestras, **adaptar** el CV a cada oferta, **mantener** los commits semanales y **explotar** la publicación del portafolio. La hoja de ruta de 90 días convierte la estrategia en tareas con plazo. Mi marca se resume en tres pilares: criterio, evidencia y constancia.
+> La matriz CAME convierte eso en acciones: **corregir** el cierre de muestras, **afrontar** las oportunidades con la Formación en Empresa (FE), los portales de empleo y la homologación, **mantener** los commits semanales y **explotar** la publicación del portafolio. La hoja de ruta de 90 días convierte la estrategia en tareas con plazo. Mi marca se resume en tres pilares: criterio, evidencia y constancia.
 
 **Pregunta al público (≈ 15 s):**
 

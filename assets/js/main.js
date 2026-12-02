@@ -210,6 +210,6 @@
   });
 
   dialog.addEventListener("close", function () {
-    contenido.replaceChildren();
+    if (!dialog.open) contenido.replaceChildren();
   });
 })();

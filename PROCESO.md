@@ -163,7 +163,7 @@ git commit -m "POPE: portafolio personal, DAFO/CAME y documentación del proceso
 git push origin main
 ```
 
-> No se hizo `push` automático: publicar deja los datos personales accesibles en internet y conviene que Jhonatan revise el resultado antes. El primer `push` lo hizo el usuario el 30/11/2026 (commit `c31fc6b`); los cambios posteriores siguen sin commitear.
+> No se hizo `push` automático: publicar deja los datos personales accesibles en internet y conviene que Jhonatan revise el resultado antes. El primer `push` lo hizo el usuario el 30/11/2026 (commit `c31fc6b`); después publicó A1/A2 (`17e25ea`) y A4 + visor (`e8c843c`), ya en `origin/main`.
 
 ---
 
@@ -179,12 +179,13 @@ git push origin main
 
 ## 8. Pendientes concretos
 
-1. Completar A4 (referencias): decidir si se publican los correos de las dos referencias y si hay un testimonio real con permiso. A3 (documentos) ya tiene sus seis enlaces.
+1. Confirmar que las dos referencias aceptan aparecer con nombre y cargo en la web y decidir si sus correos se publican también en A4 (hoy solo están en el CV).
 2. Cerrar el primer módulo funcional de miCita y sustituir la maqueta por una captura real.
 3. Comprobar que `docs/CV_Jhonatan_Albarracin.pdf` coincide con `CV_Jhonatan_Albarracin_CORREGIDO.md` y sustituirlo si no.
 4. Ensayar el guion de exposición tres veces con cronómetro.
 5. Revisar la ortografía y los enlaces antes de exponer.
-6. Mantener los commits y el `push` bajo control del usuario.
+6. Probar el visor en un móvil real y en Firefox; en Chrome ya se comprobó.
+7. Mantener los commits y el `push` bajo control del usuario.
 
 ---
 
@@ -1516,5 +1517,161 @@ El estilo del visor usa la misma paleta (fondo oscuro, marco blanco, barra roja 
 - [x] Clic en la miniatura del diploma: se abre el PDF redactado, no el JPG.
 - [x] Consola del navegador sin errores.
 - [x] 35 enlaces, 0 rotos, 0 archivos ausentes, 0 corchetes y 0 teléfonos en `index.html`.
-- [ ] El usuario comprueba el visor en GitHub Pages tras el `push`.
-- [ ] El usuario hace los commits / `push`.
+- [x] El usuario comprobó el visor en GitHub Pages tras el `push` (02/12/2026).
+- [x] El usuario hizo el commit y el `push` (01/12/2026).
+
+---
+
+## 73. Iteración 66 · revisión del pull y ajustes del visor (02/12/2026)
+
+El usuario hizo `git pull` y pidió revisar lo que llegó. El repositorio quedó en `main` = `origin/main` = `e8c843c`, sin conflictos y sin cambios locales antes de esta revisión. El pull trajo dos commits propios: `17e25ea` (A1 y A2) y `e8c843c` (A4, visor de PDFs/imágenes y actualización de la documentación).
+
+### Revisión
+
+| Comprobación | Resultado |
+| --- | --- |
+| Estado del repositorio | `main` y `origin/main` en `e8c843c`; 0 delante, 0 detrás; sin conflictos. |
+| Enlaces y anclas | 35 enlaces, 31 anclas, 0 rotos, 0 archivos ausentes, 0 teléfonos y 0 corchetes. |
+| HTML | 31 `id` únicos, 14 referencias ARIA con destino, 6 imágenes con `alt`, sin saltos de encabezado. |
+| Bitácora | Llegaba a 73 secciones (0–72) y 64 iteraciones (2–65), sin saltos. |
+| A4 | Dos referencias y el apartado de carta de PETI; panel blanco, texto en tinta, sin correos ni testimonio. |
+| Visor en producción (`?v=29`) | PDF en `iframe`, imagen, zoom 100 → 150 → 100, cierre por fondo y `Esc`, foco devuelto al enlace, contenido vaciado y consola limpia. |
+| Visor en local (`?v=30`, `main.js?v=4`) | Mismo recorrido, más apertura de imagen con `Enter`, `overscroll-behavior: contain` y sin desbordamiento horizontal. |
+
+### Ajustes
+
+1. El cierre del diálogo comprueba que ya está cerrado antes de vaciar el contenido, para no borrarlo si el evento se dispara durante una reapertura.
+2. El lienzo del visor usa `overscroll-behavior: contain` para que la rueda no arrastre la página de fondo.
+3. Se suben las versiones a `styles.css?v=30` y `main.js?v=4` para que el cambio llegue a quien ya tenía la hoja y el script anteriores.
+4. Se elimina una cabecera de tabla duplicada en `docs/01_INSTRUCCIONES_POPE.md`.
+5. Se actualizan el estado del `push` y la lista de pendientes de esta bitácora, y la nota de README sobre los huecos entre corchetes.
+6. El botón del visor se muestra como «Cerrar ×», igual que en la documentación.
+
+### Decisiones que quedan en manos del usuario
+
+- Confirmar que Guillermo Roberto Solarte y Johan Fernando Acuña aceptan aparecer con nombre y cargo en la web.
+- Decidir si sus correos se publican también en A4; hoy solo están en el CV PDF.
+- Aclarar el alcance de «Carta de recomendación»: el apartado dice que está disponible para entregas y entrevistas, pero no hay un PDF de carta enlazado.
+- Probar el visor en un móvil real y en Firefox; en Chrome ya se comprobó.
+
+### Verificación
+
+- [x] `main` = `origin/main`, sin conflictos.
+- [x] 0 corchetes, 0 teléfonos y 0 enlaces rotos.
+- [x] Visor probado en Chrome contra GitHub Pages y contra el servidor local.
+- [x] Consola sin errores y sin desbordamiento horizontal.
+- [ ] El usuario revisa estos ajustes, hace el commit y el `push`.
+
+---
+
+## 74. Iteración 67 · correcciones objetivas de la auditoría (02/12/2026)
+
+Se aplican los arreglos que no dependen de datos nuevos: nombres de documentos, textos meta, enlace del pie, guion, repositorio de miCita y PDF de presentación. El DAFO, E-Fly y el plan de visibilidad quedan a la espera de la decisión del usuario.
+
+### Cambios
+
+1. «Carta de recomendación» pasa a «certificado de prácticas» en el capítulo 02, A1 y A4; el PDF de PETI dice literalmente «Certificado de experiencia».
+2. Se eliminan las descripciones meta de 03, A1 y apéndice, y el enlace «Guía de la ficha» del pie.
+3. El guion deja de anunciarse como plantilla vacía; la guía de la ficha deja de hablar de líneas preparadas y marca la revisión final como hecha.
+4. El repositorio de miCita pierde las notas de plantilla en `00-documentoInicio.md` y `01-analisis.md`.
+5. El PDF `docs/presentación.pdf` pasa de «Soy titulado en DAW (Gijón, 2027)» a «Estoy cursando… (Gijón, fin previsto 2027)». Se reconstruye con la misma tipografía Aptos incrustada, mismo tamaño de página y mismo orden de párrafos; se comprueba que el texto extraído conserva el resto del contenido.
+6. Se sustituye «revisiones de código (code review) y metodología Scrum» por «revisión conjunta del trabajo», porque Scrum y code review no aparecen en el CV ni en el certificado de PETI.
+7. A2 añade un bloque «Visibilidad» con LinkedIn, GitHub, CV y candidaturas; la difusión se ajusta en la iteración 68.
+8. Se actualizan README y MATRIZ_EVALUACION para hablar de certificado de prácticas.
+
+### Verificación
+
+- [x] El PDF de presentación se abre, tiene una página y el texto extraído dice «Estoy cursando».
+- [x] No quedan «carta de recomendación», «Guía de la ficha», «Apartados de apoyo», «Más de cinco elementos», «Cada ficha resume» ni «plantilla vacía» en el sitio y la documentación.
+- [x] Los cambios de HTML conservan la estructura y los estilos existentes.
+- [ ] El usuario revisa el DAFO, E-Fly y el plan de visibilidad antes del commit.
+
+---
+
+## 75. Iteración 68 · DAFO, CAME, A2 y talento360 (02/12/2026)
+
+Se cierran las decisiones de contenido que quedaban abiertas en la iteración anterior.
+
+### Cambios
+
+1. Las seis «Oportunidades» del DAFO pasan a ser factores externos: Formación en Empresa (FE) del ciclo, portales de empleo, trabajo remoto, ofertas que piden inglés, homologación del título y programas de empleo joven.
+2. El bloque «A · Adaptar» pasa a «A · Afrontar» y sus seis acciones responden una a una a esas oportunidades.
+3. La acción de Corregir que hablaba de iniciar la validación del título se sustituye por explicar en el portafolio las prácticas de Flask/MongoDB y Node.js/Socket.IO, para no duplicar la homologación de Afrontar.
+4. E-Fly se retira del «Proyecto relevante» de Ingeniería y de las amenazas. En su lugar queda talento360, con ASP.NET/C#, Odoo, Python y XML, enlazado al certificado de prácticas de PETI.
+5. A2 reescribe «Cómo uso las herramientas» en primera persona: LinkedIn para publicar certificados y seguir empresas; GitHub para subir progreso y proyectos; CV adaptado al puesto; portafolio como carta de presentación. Se retira el bloque «Dónde lo comparto» porque el portafolio aún no se comparte en todos esos canales.
+6. El plan de 90 días y el pilar de evidencia pasan también a primera persona.
+7. Se actualizan `MATRIZ_EVALUACION.md` (tres bloques en A2) y `GUION_EXPOSICION.md` (Afrontar en lugar de Adaptar).
+
+### Verificación
+
+- [x] El DAFO conserva 6 elementos por cuadrante y el CAME 6 acciones por bloque.
+- [x] No quedan referencias a E-Fly en `index.html`.
+- [x] talento360 enlaza al certificado de PETI y no afirma que el código sea público.
+- [x] A2 no usa «Titular y extracto» ni frases impersonales en Visibilidad.
+- [x] Enlaces y anclas del sitio sin roturas.
+
+---
+
+## 76. Iteración 69 — Amenazas del DAFO (02/12/2026)
+
+Se cierra el cuadrante que quedaba pendiente: las Amenazas dejan de ser riesgos internos y pasan a ser factores del mercado.
+
+### Cambios
+
+1. Las seis «Amenazas» pasan a ser externas: competencia en vacantes junior, pruebas técnicas eliminatorias de JavaScript, inglés avanzado o certificado reciente, código público y demo funcional, titulación oficial española u homologada y filtros de palabras clave (ATS).
+2. Salen de Amenazas las que eran debilidades internas: fechas distintas entre CV y web, maqueta de miCita, JavaScript básico y código interno de talento360.
+3. Se retira la amenaza del DAW terminado. La titulación en curso ya figura en Debilidades y su respuesta no puede ser «terminar el DAW», porque el ciclo es el contexto de la propia ficha.
+4. El resto del DAFO no se toca. El CAME queda pendiente de reordenar sobre las amenazas nuevas.
+
+### Verificación
+
+- [x] El DAFO conserva 6 elementos por cuadrante.
+- [x] Las seis amenazas son externas y no repiten debilidades.
+- [x] No queda ninguna amenaza que se responda con «terminar el DAW».
+- [x] El CAME se reordena sobre las amenazas nuevas en la iteración 70.
+
+---
+
+## 77. Iteración 70 — Matriz CAME sobre el DAFO nuevo (02/12/2026)
+
+El CAME se reordena para responder al DAFO ya cerrado, con una acción por cada elemento.
+
+### Cambios
+
+1. C · Corregir responde a las seis debilidades: no esperar al DAW y presentar la ingeniería como formación terminada pendiente de homologación, terminar miCita, practicar JavaScript, buscar una segunda colaboración, iniciar la homologación y explicar Flask/MongoDB y Node.js/Socket.IO.
+2. A · Afrontar responde a las seis amenazas: competencia junior, pruebas técnicas de JavaScript, inglés avanzado o certificado reciente, demo funcional pública, titulación oficial y filtros ATS.
+3. M · Mantener responde a las seis fortalezas: el relato ingeniería/DAW, el certificado de PETI, los dos proyectos, el diploma, los certificados de idioma y el portafolio.
+4. E · Explotar responde a las seis oportunidades: FE, portales, trabajo remoto, ofertas con inglés, homologación y programas de empleo joven.
+5. Se retiran las acciones que hablaban del sitio y no del perfil: etiquetar la maqueta, revisar enlaces, difundir el portafolio y publicar commits.
+6. La homologación se reparte en tres momentos distintos: iniciar el trámite (Corregir), optar mientras tanto a empresas que aceptan título extranjero (Afrontar) y usar el título homologado (Explotar).
+7. Se elimina «terminar el DAW» como acción. El ciclo es el contexto de la ficha, no una tarea pendiente.
+
+### Verificación
+
+- [x] Cada bloque del CAME tiene seis acciones y siguen el orden de su cuadrante.
+- [x] Ninguna acción depende de esperar a 2027.
+- [x] No quedan acciones centradas en la web en lugar del perfil.
+- [x] El DAFO y el CAME conservan 6 elementos por bloque.
+
+---
+
+## 78. Iteración 71 — Inglés, evidencia y cierre del CAME (02/12/2026)
+
+Se rematan los puntos que quedaban abiertos en la revisión del CAME.
+
+### Cambios
+
+1. La amenaza del inglés pasa de «avanzado o certificado reciente» a «algunas ofertas piden C1; la mayoría solo pide B2 acreditado».
+2. La oportunidad 4 se ajusta al mismo criterio: la mayoría de las ofertas técnicas pide B2.
+3. Afrontar 3 cambia «renovar el B2» por «valorar preparar el C1», que es lo que responde a la amenaza.
+4. Explotar 4 presenta el B2 con su fecha en las ofertas de nivel intermedio.
+5. Mantener 6 deja de hablar de enlaces: «Mantener el portafolio actualizado y coherente con el CV».
+6. El idioma se matiza en la portada y en la fortaleza 5: «B2 (certificado en 2017)».
+7. El pilar 02 de A2 y la frase de «Portafolio» pasan de «cada afirmación» a «cada competencia y cada proyecto».
+
+### Verificación
+
+- [x] El DAFO y el CAME siguen con 6 elementos por bloque.
+- [x] La cadena del inglés (oportunidad, amenaza, Afrontar y Explotar) ya no se contradice.
+- [x] No quedan acciones centradas en la web.
+- [x] El sitio enlaza el certificado de inglés de 2017.

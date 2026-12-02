@@ -19,7 +19,7 @@ Los PDF y las imágenes locales se abren en un **visor dentro de la página**, c
 #apendice      A1 DAFO/CAME, A2 marca, A3 documentos y A4 referencias
 ```
 
-Todo lo que aparece entre corchetes `[…]` y sobre una línea es un hueco. Sustitúyelo por información real; si algún apartado no aplica, déjalo marcado como “pendiente” en vez de inventar datos.
+No quedan huecos entre corchetes: todo el contenido visible es real. Si algún apartado deja de aplicar, márcalo como “pendiente” en vez de inventar datos.
 
 ## Archivos del repositorio
 
@@ -83,7 +83,7 @@ El repositorio `jhonatan-albarracin.github.io` sirve la rama `main` desde la ra�
 
 ## Antes de publicar
 
-- A4 cerrado con dos referencias y la carta de recomendación de PETI; no se incluyen testimonio ni servicio comunitario al no haber datos reales que aportar.
+- A4 cerrado con dos referencias y el certificado de prácticas de PETI; no se incluyen testimonio ni servicio comunitario al no haber datos reales que aportar.
 - Comprobar que `docs/CV_Jhonatan_Albarracin.pdf` coincide con `docs/CV_Jhonatan_Albarracin_CORREGIDO.md`.
 - Usar `docs/04_GUIA_FICHA_PRACTICA.md` como checklist final.
 - El teléfono no se publica en la web; solo aparece en el CV para el proceso de selección.
