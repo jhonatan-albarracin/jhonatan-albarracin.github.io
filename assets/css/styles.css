@@ -206,6 +206,9 @@ a { color: var(--ink); }
 #referencias .eyebrow,
 #referencias .descripcion,
 #referencias .campo dt { color: var(--ink); }
+/* 03 y 05 también están completos: mismo tratamiento que A1, A2 y A4 */
+#proyectos .linea,
+#experiencia .linea { color: var(--ink); border-bottom-color: var(--line); font-style: normal; }
 
 /* ---------- Capítulos ---------- */
 .capitulo { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; padding: 66px 0; border-bottom: 1px solid var(--ink); scroll-margin-top: 60px; }
